@@ -21,6 +21,13 @@ Program: MIT — see `LICENSE`.
 Database: JMdict/KANJIDIC by EDRDG, CC BY-SA 4.0 — see `LICENSE-DATA.md`.
 
 
+## v0.3.4
+
+Security fixes: Android app data excluded from Android backup
+(`allowBackup=false`), update repository locked in the app (cannot be
+changed in Settings), program and database downloads verified with
+SHA-256 before use. Database v1.2.0 with 13,770 words.
+
 ## v0.3.3
 
 English interface (Home, Course, Vocab, Quiz, More, Kana, Kanji, Grammar, Progress, Settings), theme follows the system by default with manual Light/Dark, database v1.2.0 with 13,770 words (staged JMdict expansion +3,000).
