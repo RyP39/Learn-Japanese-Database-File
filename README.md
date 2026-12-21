@@ -1,16 +1,15 @@
-# Learn Japanese — Database & File Rilis
+# Learn Japanese — Database & Release Files
 
-Repository public untuk auto update aplikasi Belajar Jepang (Windows EXE +
-Android APK): berkas rilis program dan database kosakata, tanpa login.
-Kode program dan kunci tanda tangan tetap di repository private.
+Public repository for auto updates of the Learn Japanese app (Windows EXE
+and Android APK): release files and the vocabulary database, without login.
+The program code and APK signing key stay in the private repository.
 
-- `update.json` — manifest versi program + database + SHA-256 tiap berkas,
-  dibaca aplikasi saat Periksa Update.
-- `kosakata.json` — database kosakata 10.770 kata (versi di meta).
-- Rilis `v*` berisi `BelajarJepang.exe`, `BelajarJepang.apk`,
-  `kosakata.json`, dan `SHA256SUMS.txt`.
+- `update.json` — program + database version manifest + SHA-256 of each file,
+  read by the app when checking for updates.
+- `kosakata.json` — vocabulary database, 10,770 words (version in the manifest).
+- Releases `v*` contain `BelajarJepang.exe`, `BelajarJepang.apk`,
+  `kosakata.json`, and `SHA256SUMS.txt`.
 
-## Lisensi
-
-Program: MIT — lihat `LICENSE`.
-Database: JMdict/KANJIDIC2 oleh EDRDG, CC BY-SA 4.0 — lihat `LICENSE-DATA.md`.
+## Licenses
+Program: MIT — see `LICENSE`.
+Database: JMdict/KANJIDIC by EDRDG, CC BY-SA 4.0 — see `LICENSE-DATA.md`.
