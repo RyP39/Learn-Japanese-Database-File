@@ -10,6 +10,12 @@ The program code and APK signing key stay in the private repository.
 - Releases `v*` contain `BelajarJepang.exe`, `BelajarJepang.apk`,
   `kosakata.json`, and `SHA256SUMS.txt`.
 
+## AI Disclosure
+
+This app was built with the help of AI. The program code, vocabulary
+database preparation, and release files in this repository were created
+with AI assistance, so please review the app and its data with that in mind.
+
 ## Licenses
 Program: MIT — see `LICENSE`.
 Database: JMdict/KANJIDIC by EDRDG, CC BY-SA 4.0 — see `LICENSE-DATA.md`.
