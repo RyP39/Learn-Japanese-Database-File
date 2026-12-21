@@ -6,7 +6,7 @@ The program code and APK signing key stay in the private repository.
 
 - `update.json` — program + database version manifest + SHA-256 of each file,
   read by the app when checking for updates.
-- `kosakata.json` — vocabulary database, 10,770 words (version in the manifest).
+- `kosakata.json` — vocabulary database, 13,770 words (version in the manifest).
 - Releases `v*` contain `BelajarJepang.exe`, `BelajarJepang.apk`,
   `kosakata.json`, and `SHA256SUMS.txt`.
 
@@ -19,3 +19,8 @@ with AI assistance, so please review the app and its data with that in mind.
 ## Licenses
 Program: MIT — see `LICENSE`.
 Database: JMdict/KANJIDIC by EDRDG, CC BY-SA 4.0 — see `LICENSE-DATA.md`.
+
+
+## v0.3.3
+
+English interface (Home, Course, Vocab, Quiz, More, Kana, Kanji, Grammar, Progress, Settings), theme follows the system by default with manual Light/Dark, database v1.2.0 with 13,770 words (staged JMdict expansion +3,000).
