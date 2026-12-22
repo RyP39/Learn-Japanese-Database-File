@@ -17,8 +17,10 @@ Each release contains exactly four versioned assets:
 - `Learn-Japanese-Update-v<version>.zip` — update package for an
   already installed copy, without the vocabulary database.
 - `Learn-Japanese-Android-v<version>.apk` — Android app.
-- `kosakata-v<database-version>.json` — vocabulary database,
-  13,770 words.
+- `kosakata-v<database-version>.json` — database file (vocabulary, grammar, listening, reading),
+  20,000 words, 422 grammar patterns, 50 listening dialogues,
+  50 reading texts. Content updates after this need the
+  database file only, no program update or EXE restart.
 
 In the app, Settings → **Check for Updates** downloads only after you
 approve; downloads are verified by size + SHA-256 before use.
