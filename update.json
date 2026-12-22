@@ -1,5 +1,5 @@
 {
-  "versi": "0.11.7",
+  "versi": "0.11.8",
   "database": {
     "versi": "1.3.0",
     "jumlah": 20000,
@@ -8,16 +8,16 @@
   },
   "berkas": {
     "windows": {
-      "nama": "Learn-Japanese-Update-v0.11.7.zip",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.11.7/Learn-Japanese-Update-v0.11.7.zip",
-      "sha256": "a3e89a6c4ee9c393cd230dda1b88d361e6f8ef84a746af991d4cb1db9fa4b508",
+      "nama": "Learn-Japanese-Update-v0.11.8.zip",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.11.8/Learn-Japanese-Update-v0.11.8.zip",
+      "sha256": "bf4f98b40ad3bbcdf87de916dd42ff41842198c0f10048489a8aad8bcdd2188a",
       "ukuran": 2632737
     },
     "apk": {
-      "nama": "Learn-Japanese-Android-v0.11.7.apk",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.11.7/Learn-Japanese-Android-v0.11.7.apk",
-      "sha256": "f2f7bebbf0358a5481cb9fdc8d729d4beab05dca8cb8e28591be8711e6b353ed",
-      "ukuran": 7460100
+      "nama": "Learn-Japanese-Android-v0.11.8.apk",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.11.8/Learn-Japanese-Android-v0.11.8.apk",
+      "sha256": "864628ae511cdaaa03a9a0f138db39894be63210a718591cb62cb08e9e87378d",
+      "ukuran": 7460103
     },
     "vocabulary": {
       "nama": "vocabulary.json",
