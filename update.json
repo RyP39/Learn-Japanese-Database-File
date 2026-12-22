@@ -1,5 +1,5 @@
 {
-  "versi": "0.7.1",
+  "versi": "0.7.2",
   "database": {
     "versi": "1.2.0",
     "jumlah": 13770
@@ -7,15 +7,15 @@
   "berkas": {
     "exe": {
       "nama": "BelajarJepang.exe",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.1/BelajarJepang.exe",
-      "sha256": "486e11473bd480d54f087af6dc92103bd065cc3a1c16afd045b18032c723f347",
-      "ukuran": 180803584
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.2/BelajarJepang.exe",
+      "sha256": "2d9b21665f7ae98309865130fbd205bae2f392415212d0c04a46ee746c9f7a66",
+      "ukuran": 180805632
     },
     "apk": {
       "nama": "BelajarJepang.apk",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.1/BelajarJepang.apk",
-      "sha256": "cf9566e80a53dd50c667d907ef07c38ed2e38fac6a82d28edfdbb7a1ec4c2346",
-      "ukuran": 7438903
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.2/BelajarJepang.apk",
+      "sha256": "698a082200767b36d1f525a6b750a8bde1c67f7a7797f37be8726bd27fc6740b",
+      "ukuran": 7439147
     },
     "kosakata": {
       "nama": "kosakata.json",
