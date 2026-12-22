@@ -1,4 +1,4 @@
-e39fcee0d46c8849a9ac290bdd3b16d37c9e3bd7ae7758cfe4911287279999a0  Learn-Japanese-Windows-v0.9.2.zip
-337a404f3bc37dee21d4feb6a350d8b9c345bb03b3e37b1df975cc6b6ef84449  Learn-Japanese-Update-v0.9.2.zip
-69545a2a8a2fa6ebe23e0085e70755a3536963dd91471daacd52a3683b09b818  Learn-Japanese-Android-v0.9.2.apk
+1ab344165bba36612468132552f1c930e683d739ca6c7a0d16ff68387d86ecea  Learn-Japanese-Windows-v0.9.3.zip
+a7ea747484d0e327f8b53efaaff24d58a64fd699b0a768fb3722eddd9de0d3d5  Learn-Japanese-Update-v0.9.3.zip
+79360def20ac7067667f40da15235ac09ea085aa69e9022727a7bc88e3a07cff  Learn-Japanese-Android-v0.9.3.apk
 2b98dab35fcd68598b8e2b58bad409565f073403342634bd83046ff1c8c2b82c  kosakata-v1.2.0.json
