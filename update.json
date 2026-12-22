@@ -1,21 +1,21 @@
 {
-  "versi": "0.9.3",
+  "versi": "0.9.4",
   "database": {
     "versi": "1.2.0",
     "jumlah": 13770
   },
   "berkas": {
     "windows": {
-      "nama": "Learn-Japanese-Update-v0.9.3.zip",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.9.3/Learn-Japanese-Update-v0.9.3.zip",
-      "sha256": "a7ea747484d0e327f8b53efaaff24d58a64fd699b0a768fb3722eddd9de0d3d5",
-      "ukuran": 1754451
+      "nama": "Learn-Japanese-Update-v0.9.4.zip",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.9.4/Learn-Japanese-Update-v0.9.4.zip",
+      "sha256": "ade5dd2c17a004b60002e4a05dbdb369bbdb42fb03b9a90ed084b51021e8bf1d",
+      "ukuran": 1757479
     },
     "apk": {
-      "nama": "Learn-Japanese-Android-v0.9.3.apk",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.9.3/Learn-Japanese-Android-v0.9.3.apk",
-      "sha256": "79360def20ac7067667f40da15235ac09ea085aa69e9022727a7bc88e3a07cff",
-      "ukuran": 6900618
+      "nama": "Learn-Japanese-Android-v0.9.4.apk",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.9.4/Learn-Japanese-Android-v0.9.4.apk",
+      "sha256": "e761357f8d7b852c5ebafdaa42dda879f5966be8c987970c4be002cb764c45fc",
+      "ukuran": 6903486
     },
     "kosakata": {
       "nama": "kosakata.json",
