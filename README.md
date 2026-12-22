@@ -12,10 +12,15 @@ the private repository.
 Each release contains exactly four versioned assets:
 
 - `Learn-Japanese-Windows-v<version>.zip` — full Windows portable
-  folder (small `BelajarJepang.exe` + separate `app/` program files;
-  extract and run, no installer). Always the newest version.
+  folder `Learn Japanese` (small `Learn Japanese.exe` + separate
+  `app/` program files; extract and run, no installer). Always
+  the newest version.
 - `Learn-Japanese-Update-v<version>.zip` — update package for an
   already installed copy, without the vocabulary database.
+  Updating from an older `BelajarJepang` folder/EXE renames the
+  folder and EXE to `Learn Japanese` automatically after you
+  click Restart; progress in `data/` moves with the folder
+  unchanged.
 - `Learn-Japanese-Android-v<version>.apk` — Android app.
 - `kosakata-v<database-version>.json` — database file (vocabulary, grammar, listening, reading),
   20,000 words, 422 grammar patterns, 50 listening dialogues,
