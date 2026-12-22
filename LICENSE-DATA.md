@@ -11,6 +11,11 @@
   vocabulary lists since 2010.
 - Kanji data (on/kun readings, English meanings, stroke counts, grade) comes from
   **KANJIDIC2** by EDRDG, licensed under **CC BY-SA 4.0**, file
-  `www/data/kanji.json` (full 13,108 kanji). Attribution is shown in the app.
+  `app/data/kanji.json` (full 13,108 kanji). Attribution is shown in the app.
 - Kana material and the 422 grammar patterns were written for this app; grammar
   JLPT levels are curriculum estimates, not an official list.
+
+- Stroke-order data comes from **KanjiVG** by Ulrich Apel
+  (https://kanjivg.tagaini.net), release r20250816, licensed under
+  **CC BY-SA 3.0**. The derivative file `app/data/strokes.json`
+  carries the same license. Attribution is shown in the app.
