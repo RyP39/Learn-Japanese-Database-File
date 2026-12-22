@@ -5,13 +5,23 @@ portable ZIP and Android APK): release files and the vocabulary
 database, without login.
 The program code and APK signing key stay in the private repository.
 
-- `update.json` — program + database version manifest + SHA-256 of each file,
-  read by the app when checking for updates.
-- `kosakata.json` — vocabulary database, 13,770 words (version in the manifest).
-- Releases `v*` contain `BelajarJepang-Windows-Portable.zip` (small
-  `BelajarJepang.exe` + separate `www/` app files; extract and run,
-  no installer), `BelajarJepang.apk`, `kosakata.json`,
-  `SHA256SUMS.txt`, and per-file update assets (`www__*`).
+- `update.json` — program + database version manifest + SHA-256 of each
+  file, read by the app when checking for updates. It lives in this
+  repository root, not as a release asset.
+- Each release contains exactly four versioned assets:
+  - `Learn-Japanese-Windows-v<version>.zip` — full Windows portable
+    folder (small `BelajarJepang.exe` + separate `app/` program files;
+    extract and run, no installer). Always the newest version.
+  - `Learn-Japanese-Update-v<version>.zip` — update package for an
+    already installed copy, without the vocabulary database.
+  - `Learn-Japanese-Android-v<version>.apk` — Android app.
+  - `kosakata-v<database-version>.json` — vocabulary database,
+    13,770 words.
+
+On Windows, progress and the app log stay inside the program folder,
+in the `data/` subfolder next to the EXE (`data/kemajuan.json` and
+`data/log.txt`), so updates never overwrite them and the whole folder
+stays portable.
 
 ## Private use
 
@@ -29,15 +39,4 @@ with AI assistance, so please review the app and its data with that in mind.
 ## Licenses
 Program: MIT — see `LICENSE`.
 Database: JMdict/KANJIDIC by EDRDG, CC BY-SA 4.0 — see `LICENSE-DATA.md`.
-
-
-## v0.3.4
-
-Security fixes: Android app data excluded from Android backup
-(`allowBackup=false`), update repository locked in the app (cannot be
-changed in Settings), program and database downloads verified with
-SHA-256 before use. Database v1.2.0 with 13,770 words.
-
-## v0.3.3
-
-English interface (Home, Course, Vocab, Quiz, More, Kana, Kanji, Grammar, Progress, Settings), theme follows the system by default with manual Light/Dark, database v1.2.0 with 13,770 words (staged JMdict expansion +3,000).
+Stroke order: KanjiVG by Ulrich Apel, CC BY-SA 3.0.
