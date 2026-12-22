@@ -20,9 +20,13 @@ Each release contains exactly four versioned assets:
   Updating from an older `BelajarJepang` folder/EXE renames the
   folder and EXE to `Learn Japanese` automatically after you
   click Restart; progress in `data/` moves with the folder
-  unchanged.
+  unchanged. Updating from v0.11.3 renames the old Indonesian
+  file names to English (`logic.js`, `material-data.js`,
+  `course-data.js`, `data/vocabulary.json`, `data/strokes.json`,
+  `data/progress.json`) automatically; progress and the
+  vocabulary database on disk are migrated, never overwritten.
 - `Learn-Japanese-Android-v<version>.apk` — Android app.
-- `kosakata-v<database-version>.json` — database file (vocabulary, grammar, listening, reading),
+- `vocabulary-v<database-version>.json` — database file (vocabulary, grammar, listening, reading),
   20,000 words, 422 grammar patterns, 50 listening dialogues,
   50 reading texts. Content updates after this need the
   database file only, no program update or EXE restart.
@@ -30,7 +34,7 @@ Each release contains exactly four versioned assets:
 In the app, Settings → **Check for Updates** downloads only after you
 approve; downloads are verified by size + SHA-256 before use.
 On Windows, progress and the app log stay inside the program folder,
-in the `data/` subfolder next to the EXE (`data/kemajuan.json` and
+in the `data/` subfolder next to the EXE (`data/progress.json` and
 `data/log.txt`), so updates never overwrite them.
 Every fix release goes up exactly one step; new features bump the
 minor number. Every update must pass a bug check before release:
@@ -56,3 +60,4 @@ with AI assistance, so please review the app and its data with that in mind.
 Program: MIT — see `LICENSE`.
 Database: JMdict/KANJIDIC by EDRDG, CC BY-SA 4.0 — see `LICENSE-DATA.md`.
 Stroke order: KanjiVG by Ulrich Apel, CC BY-SA 3.0.
+
