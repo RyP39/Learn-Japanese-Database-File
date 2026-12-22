@@ -1,5 +1,7 @@
 # Learn Japanese — Database & Release Files
 
+<img src="icon.svg" width="96" alt="Learn Japanese logo: an open book with a purple あ">
+
 Public repository for auto updates of the Learn Japanese app (Windows
 portable ZIP and Android APK): release files and the vocabulary
 database, without login. The program code and APK signing key stay in
