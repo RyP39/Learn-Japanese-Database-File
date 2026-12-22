@@ -25,6 +25,13 @@ approve; downloads are verified by size + SHA-256 before use.
 On Windows, progress and the app log stay inside the program folder,
 in the `data/` subfolder next to the EXE (`data/kemajuan.json` and
 `data/log.txt`), so updates never overwrite them.
+Every fix release goes up exactly one step; new features bump the
+minor number. Every update must pass a bug check before release:
+sweep navigation/sidebar, Lesson, Practice, Notebook,
+Settings/update/log, voice, Writing, saved state, PC/phone CSS,
+the Windows launcher, Android, and the build workflow; add a
+fixture per finding, fix blockers in the same version, and record
+any backlog by name.
 
 ## Private use
 
