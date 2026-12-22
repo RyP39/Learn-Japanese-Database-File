@@ -1,14 +1,24 @@
 # Learn Japanese — Database & Release Files
 
-Public repository for auto updates of the Learn Japanese app (Windows EXE
-and Android APK): release files and the vocabulary database, without login.
+Public repository for auto updates of the Learn Japanese app (Windows
+portable ZIP and Android APK): release files and the vocabulary
+database, without login.
 The program code and APK signing key stay in the private repository.
 
 - `update.json` — program + database version manifest + SHA-256 of each file,
   read by the app when checking for updates.
 - `kosakata.json` — vocabulary database, 13,770 words (version in the manifest).
-- Releases `v*` contain `BelajarJepang.exe`, `BelajarJepang.apk`,
-  `kosakata.json`, and `SHA256SUMS.txt`.
+- Releases `v*` contain `BelajarJepang-Windows-Portable.zip` (small
+  `BelajarJepang.exe` + separate `www/` app files; extract and run,
+  no installer), `BelajarJepang.apk`, `kosakata.json`,
+  `SHA256SUMS.txt`, and per-file update assets (`www__*`).
+
+## Private use
+
+This repository and its releases are for the repository owner's
+private use. That note does not change the licences below: the
+program stays MIT and the database keeps its CC BY-SA licence and
+attribution.
 
 ## AI Disclosure
 
