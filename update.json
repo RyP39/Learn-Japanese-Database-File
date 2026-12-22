@@ -1,140 +1,27 @@
 {
-  "versi": "0.7.8",
+  "versi": "0.7.9",
   "database": {
     "versi": "1.2.0",
     "jumlah": 13770
   },
   "berkas": {
-    "exe": {
-      "nama": "BelajarJepang.exe",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/BelajarJepang.exe",
-      "sha256": "b792f4d48c2a11b2574e32d1f199e7087f4eecb99b940bdb21e8306a2efcb75d",
-      "ukuran": 17920
+    "windows": {
+      "nama": "Learn-Japanese-Update-v0.7.9.zip",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.9/Learn-Japanese-Update-v0.7.9.zip",
+      "sha256": "b576ab91e3a5e6a06139b2c86411b636af39c2fa645b79b16f5bbc58dbd57a5a",
+      "ukuran": 1360775
     },
     "apk": {
-      "nama": "BelajarJepang.apk",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/BelajarJepang.apk",
-      "sha256": "aa161f8feda87602d2549fff16de13d97925202df4d68c0317805c48058ff2c6",
-      "ukuran": 7439721
+      "nama": "Learn-Japanese-Android-v0.7.9.apk",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.9/Learn-Japanese-Android-v0.7.9.apk",
+      "sha256": "566238fa599f535cac623385cae12d484fb426632d1ca4642ccdb8d648a7f41f",
+      "ukuran": 7439411
     },
     "kosakata": {
       "nama": "kosakata.json",
       "url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/kosakata.json",
       "sha256": "2b98dab35fcd68598b8e2b58bad409565f073403342634bd83046ff1c8c2b82c",
       "ukuran": 5512714
-    },
-    "windows": {
-      "nama": "BelajarJepang-Windows-Portable.zip",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/BelajarJepang-Windows-Portable.zip",
-      "sha256": "0708b7a4aba2e16de5de62c9562f117e942c5ede025af8426a3a733456025fba",
-      "ukuran": 2794620,
-      "berkas": [
-        {
-          "jalur": "BelajarJepang.exe",
-          "nama": "BelajarJepang.exe",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/BelajarJepang.exe",
-          "sha256": "b792f4d48c2a11b2574e32d1f199e7087f4eecb99b940bdb21e8306a2efcb75d",
-          "ukuran": 17920
-        },
-        {
-          "jalur": "www/app.js",
-          "nama": "www__app.js",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__app.js",
-          "sha256": "3bbc33522f2d77f86a99b9857de44abcc0ab7b4222055cc7d454a3d4ad0bc43a",
-          "ukuran": 114781
-        },
-        {
-          "jalur": "www/data-course.js",
-          "nama": "www__data-course.js",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__data-course.js",
-          "sha256": "d76f20b54505ac4907e79eca97161baa54be88b8bfc776e72d5bf35869ba3862",
-          "ukuran": 101336
-        },
-        {
-          "jalur": "www/data-materi.js",
-          "nama": "www__data-materi.js",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__data-materi.js",
-          "sha256": "866ac176256968a4dca1873369ef08d282b9c1d248aeb7220c119003cbd2375a",
-          "ukuran": 2829
-        },
-        {
-          "jalur": "www/data-tata-bahasa.js",
-          "nama": "www__data-tata-bahasa.js",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__data-tata-bahasa.js",
-          "sha256": "cc06f49c91461beb680e62cf8ecef736a8ff26e737b005664a2e29ced4a62c2d",
-          "ukuran": 198096
-        },
-        {
-          "jalur": "www/data/goresan.json",
-          "nama": "www__data__goresan.json",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__data__goresan.json",
-          "sha256": "a25cb00871de1427d6f1a19a3b5ea231404591a722bdcd3a63624bc4f614c579",
-          "ukuran": 2200415
-        },
-        {
-          "jalur": "www/data/kanji.json",
-          "nama": "www__data__kanji.json",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__data__kanji.json",
-          "sha256": "dbc0d7581eba9b67c142cde10a8bc0aee8f8fcb3b536ddddd5477118a83aca04",
-          "ukuran": 1875045
-        },
-        {
-          "jalur": "www/data/kosakata.json",
-          "nama": "www__data__kosakata.json",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__data__kosakata.json",
-          "sha256": "2b98dab35fcd68598b8e2b58bad409565f073403342634bd83046ff1c8c2b82c",
-          "ukuran": 5512714
-        },
-        {
-          "jalur": "www/icon.svg",
-          "nama": "www__icon.svg",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__icon.svg",
-          "sha256": "ec05207a4170dbd99072d1a78ff3a810ed526273b52f2d209de590687ace664a",
-          "ukuran": 231
-        },
-        {
-          "jalur": "www/index.html",
-          "nama": "www__index.html",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__index.html",
-          "sha256": "556e9909b801d1e09e36b21d784b3859dc1e0725a60c37111349d791f2d9213a",
-          "ukuran": 2219
-        },
-        {
-          "jalur": "www/logika.js",
-          "nama": "www__logika.js",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__logika.js",
-          "sha256": "dff5aaa61fd306ff29f29c67909f008417726791182217bbaef179c1f93e0454",
-          "ukuran": 47268
-        },
-        {
-          "jalur": "www/manifest.webmanifest",
-          "nama": "www__manifest.webmanifest",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__manifest.webmanifest",
-          "sha256": "b92394628a259adf046266d60857190c0401c4a435241aae57154c43c9eb3aa6",
-          "ukuran": 268
-        },
-        {
-          "jalur": "www/srs.js",
-          "nama": "www__srs.js",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__srs.js",
-          "sha256": "20ef4c0fa6fbeb1028fa9995c7a008d80652b319f45b90e5cee0222549495376",
-          "ukuran": 1461
-        },
-        {
-          "jalur": "www/style.css",
-          "nama": "www__style.css",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__style.css",
-          "sha256": "c59237de1b0890f9712e9236dbdf3463b996f27e133b737fb5abe796132036c6",
-          "ukuran": 12583
-        },
-        {
-          "jalur": "www/sw.js",
-          "nama": "www__sw.js",
-          "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.7.8/www__sw.js",
-          "sha256": "20635b66b99c1e04ad894d62ea9df81a8f47b817eb8cf763a3a1a793d79ec0dc",
-          "ukuran": 811
-        }
-      ]
     }
   }
 }
