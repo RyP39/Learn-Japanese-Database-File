@@ -1,35 +1,35 @@
 {
-  "versi": "0.12.1",
+  "versi": "0.12.2",
   "database": {
-    "versi": "1.4.0",
+    "versi": "1.4.1",
     "jumlah": 20000,
     "format": 3,
     "program_min": "0.12.0"
   },
   "berkas": {
     "windows": {
-      "nama": "Learn-Japanese-Update-v0.12.1.zip",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.12.1/Learn-Japanese-Update-v0.12.1.zip",
-      "sha256": "7323004791130474448f3c46dbf314960caf271af553c350c785153eb3dcde39",
-      "ukuran": 2614435
+      "nama": "Learn-Japanese-Update-v0.12.2.zip",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.12.2/Learn-Japanese-Update-v0.12.2.zip",
+      "sha256": "510192acb5cb8723a63552ef620d842307da85ca2cdc33926bbd2d0f3b3aa685",
+      "ukuran": 2615000
     },
     "apk": {
-      "nama": "Learn-Japanese-Android-v0.12.1.apk",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.12.1/Learn-Japanese-Android-v0.12.1.apk",
-      "sha256": "f792b1c7d26cc8c7febe737d98cb2fb55a2f7d906f51cda1bbb0a4a1b4a1a5b5",
-      "ukuran": 7461948
+      "nama": "Learn-Japanese-Android-v0.12.2.apk",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.12.2/Learn-Japanese-Android-v0.12.2.apk",
+      "sha256": "7ebb8f103e358741ce6ad982920334985ab03a6ef1f6a5ee2f9dcc1e983ba103",
+      "ukuran": 7462534
     },
     "vocabulary": {
       "nama": "vocabulary.json",
       "url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/vocabulary.json",
-      "sha256": "e535bcdb7de21cd046bdbb23028ba4358eb3dcb2944f247c43ded54330024801",
-      "ukuran": 8757572
+      "sha256": "f02132a2dbe3399b5097ecb8b6a5622a620f753d9de04cc1d6d88c81c0d8e8f4",
+      "ukuran": 8757664
     },
     "kosakata": {
       "nama": "kosakata.json",
       "url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/kosakata.json",
-      "sha256": "e535bcdb7de21cd046bdbb23028ba4358eb3dcb2944f247c43ded54330024801",
-      "ukuran": 8757572
+      "sha256": "f02132a2dbe3399b5097ecb8b6a5622a620f753d9de04cc1d6d88c81c0d8e8f4",
+      "ukuran": 8757664
     }
   }
 }
