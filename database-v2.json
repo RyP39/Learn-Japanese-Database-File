@@ -1,17 +1,17 @@
 {
   "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.13.0)",
-  "versi": "2.4.0",
+  "versi": "2.4.1",
   "format": 4,
   "program_min": "0.13.0",
-  "tag": "database-v2.4.0",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.4.0",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.0/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.0/",
+  "tag": "database-v2.4.1",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.4.1",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.1/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.1/",
   "zip": {
-    "nama": "database-v2.4.0.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.0/database-v2.4.0.zip",
-    "sha256": "bee175122454324d39d9b404ee2b74d4b3941a64f3740d6411d6908a5abf00cf",
-    "ukuran": 9059444
+    "nama": "database-v2.4.1.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.1/database-v2.4.1.zip",
+    "sha256": "6b8fff7a3e8b18c7406e0a4c56844596f16323811bdf7811c47bb9e3cb904a6b",
+    "ukuran": 9244304
   },
   "hitungan": {
     "kosakata": 50000,
@@ -23,5 +23,5 @@
     "kanji": 13108,
     "coretan": 2499
   },
-  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca 4 (aplikasi >= 0.13.0 + Space Belajar Jepang) mengambil manifest_url, verifikasi zip terhadap manifest, unduh paket utuh dan tetap di paket lama bila tidak cocok. Paket v2.4.0: batch soal 1-14 plus 7 soal penutup audit akhir, bank 8.886, target rasional 82 materi 4.680 tercapai, sisa kekurangan 0; audit kata per kata dalam konteks dan pemetaan modul Pra-N5 Dasar vs Siap N5."
+  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca 0.13.0+ dan Space Belajar Jepang mengambil manifest_url, verifikasi zip terhadap manifest, unduh paket utuh dan tetap di paket lama bila tidak cocok. Pakai v2.4.1: batch soal 1-14 plus 7 soal penutup audit akhir, bank 8.886, target rasional 82 materi 4.680 tercapai sisa kekurangan 0; 423 soal Reading templat v2.4.0 ditulis ulang per teks stimulusnya (kelompok templat 142 -> 0, 421 cermin reading tersinkron); koreksi stimulus teh rea2-N5-07/-15/-23 dan rea2-N4-08/-16/-24 menjadi minum teh di JP/EN/ID; audit kata per kata dalam konteks dan pemetaan modul Pra-N5 Dasar vs Siap N5."
 }
