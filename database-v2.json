@@ -1,17 +1,17 @@
 {
   "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.13.0)",
-  "versi": "2.2.2",
+  "versi": "2.4.0",
   "format": 4,
   "program_min": "0.13.0",
-  "tag": "database-v2.2.2",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.2.2",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.2/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.2/",
+  "tag": "database-v2.4.0",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.4.0",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.0/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.0/",
   "zip": {
-    "nama": "database-v2.2.2.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.2/database-v2.2.2.zip",
-    "sha256": "a15f3d28f9e9d7dfab81ab583a1b475d7ffe6deacdec165ffa903a6b0796534e",
-    "ukuran": 8292799
+    "nama": "database-v2.4.0.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.4.0/database-v2.4.0.zip",
+    "sha256": "bee175122454324d39d9b404ee2b74d4b3941a64f3740d6411d6908a5abf00cf",
+    "ukuran": 9059444
   },
   "hitungan": {
     "kosakata": 50000,
@@ -19,9 +19,9 @@
     "pelajaran": 82,
     "listening": 200,
     "reading": 200,
-    "bank_soal": 5547,
+    "bank_soal": 8886,
     "kanji": 13108,
     "coretan": 2499
   },
-  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca 4 (aplikasi >=0.13.0 dan Space Belajar Jepang) mengambil manifest_url, verifikasi zip terhadap manifest, menolak paket utuh dan tetap memakai database lama bila tidak cocok. Paket v2.2.2: batch 1 penambahan soal bertahap menuju target 50 layak per materi berplafon cakupan (Pengantar max 10, sub kana/kanji awal mengikuti prasyarat), 78 soal baru Hiragana/Katakana UJ-005098..UJ-005175 + perbaikan pembahasan UJ-004629/UJ-004647 tanpa aksara, bank 5.547 Pra-N5 1.347; pool layak tahap batch 1 Pengenalan 25, Hiragana 10/15/20/25/25/25, Katakana 15/25, counter Tes Materi tetap di-clamp ke pool nyata."
+  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca 4 (aplikasi >= 0.13.0 + Space Belajar Jepang) mengambil manifest_url, verifikasi zip terhadap manifest, unduh paket utuh dan tetap di paket lama bila tidak cocok. Paket v2.4.0: batch soal 1-14 plus 7 soal penutup audit akhir, bank 8.886, target rasional 82 materi 4.680 tercapai, sisa kekurangan 0; audit kata per kata dalam konteks dan pemetaan modul Pra-N5 Dasar vs Siap N5."
 }
