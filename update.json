@@ -1,23 +1,32 @@
 {
-  "versi": "0.12.4",
+  "versi": "0.13.0",
   "database": {
     "versi": "1.4.1",
     "jumlah": 20000,
     "format": 3,
     "program_min": "0.12.0"
   },
+  "database_paket": {
+    "versi": "2.0.0",
+    "format": 4,
+    "program_min": "0.13.0",
+    "penunjuk": "database-v2.json",
+    "penunjuk_url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/database-v2.json",
+    "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.0.0/manifest.json",
+    "catatan": "Entri database di atas sengaja tetap legacy v1.4.1 selama transisi: aplikasi lama hanya mengambil program 0.13.0 dulu dan tidak diminta membaca format 4. Program 0.13.0 mulai dengan paket v2.0.0 terbundel, lalu update database berikutnya lewat database-v2.json."
+  },
   "berkas": {
     "windows": {
-      "nama": "Learn-Japanese-Update-v0.12.4.zip",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.12.4/Learn-Japanese-Update-v0.12.4.zip",
-      "sha256": "49ca4bae85f2d490a1eca255940ebb6098e11e297de76d3afa6818fb5e5d5a9f",
-      "ukuran": 2621150
+      "nama": "Learn-Japanese-Update-v0.13.0.zip",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.13.0/Learn-Japanese-Update-v0.13.0.zip",
+      "sha256": "2b41a8a1582116bbdca9f55f7a67b17493f6aa348036b810c3dd1e572684665b",
+      "ukuran": 7471788
     },
     "apk": {
-      "nama": "Learn-Japanese-Android-v0.12.4.apk",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.12.4/Learn-Japanese-Android-v0.12.4.apk",
-      "sha256": "a986d8b6f3f10eb49aa8d695741b774e7733dbcda6a4296b4c509c33f691f0b1",
-      "ukuran": 7468815
+      "nama": "Learn-Japanese-Android-v0.13.0.apk",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.13.0/Learn-Japanese-Android-v0.13.0.apk",
+      "sha256": "af5abaa7aa67ca91c05a9bd57880989a8a2125c0f00f5630c51f15a185431b93",
+      "ukuran": 11143264
     },
     "vocabulary": {
       "nama": "vocabulary.json",
