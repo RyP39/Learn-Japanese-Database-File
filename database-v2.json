@@ -1,17 +1,17 @@
 {
   "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.13.0)",
-  "versi": "2.2.1",
+  "versi": "2.2.2",
   "format": 4,
   "program_min": "0.13.0",
-  "tag": "database-v2.2.1",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.2.1",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.1/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.1/",
+  "tag": "database-v2.2.2",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.2.2",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.2/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.2/",
   "zip": {
-    "nama": "database-v2.2.1.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.1/database-v2.2.1.zip",
-    "sha256": "3e5d0d93c4c248c8c708984543ff0ea6569e5632cc9cae50e7328f3dc8600a84",
-    "ukuran": 8283435
+    "nama": "database-v2.2.2.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.2/database-v2.2.2.zip",
+    "sha256": "a15f3d28f9e9d7dfab81ab583a1b475d7ffe6deacdec165ffa903a6b0796534e",
+    "ukuran": 8292799
   },
   "hitungan": {
     "kosakata": 50000,
@@ -19,9 +19,9 @@
     "pelajaran": 82,
     "listening": 200,
     "reading": 200,
-    "bank_soal": 5469,
+    "bank_soal": 5547,
     "kanji": 13108,
     "coretan": 2499
   },
-  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca 4 (aplikasi >=0.13.0 dan Space Belajar Jepang) mengambil manifest_url, verifikasi zip terhadap manifest, menolak paket utuh dan tetap memakai database lama bila tidak cocok. Paket v2.2.1: audit penempatan semua materi, soal generik nyasar ke materi topiknya atau pool tingkat materi_id null, Pengenalan 25 soal konsep tanpa aksara, bank 5.469 Pra-N5 1.269, penanda pembicara stimulus listening lama, bacaan_varian 30 kata ambigu; pool Tes Materi adalah pool spesifik nyata per topik (counter di-clamp), bukan min 50 tempelan generik."
+  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca 4 (aplikasi >=0.13.0 dan Space Belajar Jepang) mengambil manifest_url, verifikasi zip terhadap manifest, menolak paket utuh dan tetap memakai database lama bila tidak cocok. Paket v2.2.2: batch 1 penambahan soal bertahap menuju target 50 layak per materi berplafon cakupan (Pengantar max 10, sub kana/kanji awal mengikuti prasyarat), 78 soal baru Hiragana/Katakana UJ-005098..UJ-005175 + perbaikan pembahasan UJ-004629/UJ-004647 tanpa aksara, bank 5.547 Pra-N5 1.347; pool layak tahap batch 1 Pengenalan 25, Hiragana 10/15/20/25/25/25, Katakana 15/25, counter Tes Materi tetap di-clamp ke pool nyata."
 }
