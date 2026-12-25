@@ -1,17 +1,17 @@
 {
   "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.13.0)",
-  "versi": "2.1.0",
+  "versi": "2.2.0",
   "format": 4,
   "program_min": "0.13.0",
-  "tag": "database-v2.1.0",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.1.0",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.1.0/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.1.0/",
+  "tag": "database-v2.2.0",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.2.0",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.0/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.0/",
   "zip": {
-    "nama": "database-v2.1.0.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.1.0/database-v2.1.0.zip",
-    "sha256": "6206493e7c494f0d7b926669feb0aa64eeb3856f39aaa495f5945b196486d142",
-    "ukuran": 6981447
+    "nama": "database-v2.2.0.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.2.0/database-v2.2.0.zip",
+    "sha256": "67472af633b50c0ef40e17b82b71bf672ff531b4ea257b69f969f6182cdf895e",
+    "ukuran": 8299238
   },
   "hitungan": {
     "kosakata": 50000,
@@ -23,5 +23,5 @@
     "kanji": 13108,
     "coretan": 2499
   },
-  "catatan": "update.json menunjuk program v0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya aplikasi lama mengambil program dulu dan tidak diminta membaca format 4. Pembaca format 4 (aplikasi >= 0.13.0 dan Space Belajar Jepang) mengambil manifest_url, memverifikasi sha256 tiap berkas terhadap manifest, dan menolak paket yang tidak cocok. Paket v2.1.0: bank soal 5.466 (Pra-N5 1.266), semua materi minimal 50 soal."
+  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca format 4 (aplikasi >= 0.13.0 dan Space Belajar Jepang) mengambil manifest_url, memverifikasi zip terhadap manifest, menolak paket utuh dan tetap memakai database lama bila tidak cocok. Paket v2.2.0: dua bahasa Indonesia/Inggris semua tingkat + Umum (kosakata arti_id 50.000/50.000, bank soal 5.466 Pra-N5 1.266, semua materi minimal 50 soal), field lama dipertahankan fallback."
 }
