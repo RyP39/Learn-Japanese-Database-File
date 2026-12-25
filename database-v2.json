@@ -1,0 +1,27 @@
+{
+  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.13.0)",
+  "versi": "2.0.0",
+  "format": 4,
+  "program_min": "0.13.0",
+  "tag": "database-v2.0.0",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.0.0",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.0.0/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.0.0/",
+  "zip": {
+    "nama": "database-v2.0.0.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.0.0/database-v2.0.0.zip",
+    "sha256": "70fdaf70119ac0cbca1f0e267dd8c7e8aea73e1fdb2203c78348ea31c4650169",
+    "ukuran": 6911608
+  },
+  "hitungan": {
+    "kosakata": 50000,
+    "grammar": 1000,
+    "pelajaran": 82,
+    "listening": 200,
+    "reading": 200,
+    "bank_soal": 5000,
+    "kanji": 13108,
+    "coretan": 2499
+  },
+  "catatan": "update.json tetap menunjuk aplikasi v0.12.4 + database v1.4.1 format 3 untuk aplikasi lama. Pembaca format 4 mengambil manifest_url, memverifikasi sha256 tiap berkas terhadap manifest, dan menolak paket yang tidak cocok."
+}
