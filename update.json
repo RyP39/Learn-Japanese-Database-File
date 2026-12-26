@@ -1,5 +1,5 @@
 {
-  "versi": "0.13.3",
+  "versi": "0.14.0",
   "database": {
     "versi": "1.4.1",
     "jumlah": 20000,
@@ -9,24 +9,24 @@
   "database_paket": {
     "versi": "2.6.0",
     "format": 4,
-    "program_min": "0.13.3",
+    "program_min": "0.14.0",
     "penunjuk": "database-v2.json",
     "penunjuk_url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/database-v2.json",
     "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.6.0/manifest.json",
-    "catatan": "Entri database di atas sengaja tetap legacy v1.4.1 selama transisi: aplikasi lama hanya mengambil program 0.13.3 dulu dan tidak diminta membaca format 4. Program 0.13.3 mulai dengan paket v2.6.0 terbundel, lalu update database berikutnya lewat database-v2.json dan launcher PC/Android native."
+    "catatan": "Entri database di atas sengaja tetap legacy v1.4.1 selama transisi: aplikasi lama hanya mengambil program 0.14.0 dulu dan tidak diminta membaca format 4. Program 0.14.0 mulai dengan paket v2.6.0 terbundel, lalu update database berikutnya lewat database-v2.json dan launcher PC/Android native."
   },
   "berkas": {
     "windows": {
-      "nama": "Learn-Japanese-Update-v0.13.3.zip",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.13.3/Learn-Japanese-Update-v0.13.3.zip",
-      "sha256": "5d21d2ad7aef47cf50ffac86b98128eb07c920a21df1d20a73af083c253fe8ff",
-      "ukuran": 14613125
+      "nama": "Learn-Japanese-Update-v0.14.0.zip",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.0/Learn-Japanese-Update-v0.14.0.zip",
+      "sha256": "a0d99d968ffd28e4024a79e1059d0785a8528197be79f7b1f4f8e1e33331e3db",
+      "ukuran": 14617372
     },
     "apk": {
-      "nama": "Learn-Japanese-Android-v0.13.3.apk",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.13.3/Learn-Japanese-Android-v0.13.3.apk",
-      "sha256": "519811902c12c11665ef20edda2284b4062c8c150fcafa116a97697f637c36ed",
-      "ukuran": 18314977
+      "nama": "Learn-Japanese-Android-v0.14.0.apk",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.0/Learn-Japanese-Android-v0.14.0.apk",
+      "sha256": "89cbfd197722dbeaa42bc57acff3e8825a045b8dc1a08d5e305b9a1278594c05",
+      "ukuran": 18316833
     },
     "vocabulary": {
       "nama": "vocabulary.json",
