@@ -1,27 +1,28 @@
 {
   "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.13.0)",
-  "versi": "2.5.0",
+  "versi": "2.6.0",
   "format": 4,
   "program_min": "0.13.0",
-  "tag": "database-v2.5.0",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.5.0",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.5.0/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.5.0/",
+  "tag": "database-v2.6.0",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v2.6.0",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.6.0/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.6.0/",
   "zip": {
-    "nama": "database-v2.5.0.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.5.0/database-v2.5.0.zip",
-    "sha256": "6957909489be7e08cab8334df5935ad6d728402a32779aebe71e88f9190c6b0c",
-    "ukuran": 13008962
+    "nama": "database-v2.6.0.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v2.6.0/database-v2.6.0.zip",
+    "sha256": "5b07fc95a6a8c2fac615b40fb266c7e8c273fd2ac8f4803ca7db73931bff6c27",
+    "ukuran": 14021671
   },
   "hitungan": {
-    "kosakata": 50001,
+    "kosakata": 49896,
     "grammar": 1000,
     "pelajaran": 82,
     "listening": 500,
     "reading": 500,
-    "bank_soal": 11817,
+    "bank_soal": 11649,
     "kanji": 13108,
-    "coretan": 2499
+    "coretan": 2500,
+    "segmentasi": 7523
   },
-  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca 0.13.0+ dan Space Belajar Jepang mengambil manifest_url, verifikasi zip terhadap sha256, unduh utuh dan tukar hanya bila cocok. Paket v2.5.0: Reading/Listening 500 masing-masing (Dasar Bahasa Jepang 25, Siap N5 50, N5-N1 masing-masing 85), kosakata 50.001, bank 11.817, contoh dan arti kanji Indonesia/Inggris lengkap, 255 kata ambigu/551 varian konteks. Backlog: teks Reading rea2 slot-pattern dan kelompok longgar soal sudah 0. Peninjauan penutur asli belum dilakukan (catatan backlog)."
+  "catatan": "update.json menunjuk program 0.13.0 dengan entri database legacy v1.4.1 format 3 selama transisi, supaya program lama tidak membaca format 4. Pembaca 0.13.0+ dan Space Belajar Jepang mengambil manifest_url, verifikasi zip terhadap sha256, unduh utuh dan tukar hanya bila cocok. Paket v2.6.0: audit konteks seluruh database, pola native sebagai pola saja dengan isi orisinal, kosakata 49.896, Listening/Reading 500 masing-masing, bank 11.649, segmentasi 7.523 aditif, penanda consumer boleh_ujian/ujian_satu_stimulus/label_popup/boleh_soal_target. Keputusan kanji_baru n1-10 belum diterapkan dan menunggu keputusan RyP; bentuk kana saat ini sah. Peninjauan penutur asli belum dilakukan (catatan backlog)."
 }
