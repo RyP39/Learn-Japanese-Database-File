@@ -1,28 +1,28 @@
 {
-  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.13.0)",
-  "versi": "3.0.0",
+  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.13)",
+  "versi": "3.0.1",
   "format": 4,
-  "program_min": "0.13.0",
-  "tag": "database-v3.0.0",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.0",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.0/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.0/",
+  "program_min": "0.14.13",
+  "tag": "database-v3.0.1",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.1",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.1/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.1/",
   "zip": {
-    "nama": "database-v3.0.0.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.0/database-v3.0.0.zip",
-    "sha256": "e8ad361ce38dd7018ab05fd2c7d6a228d3e524683b2d3b8c6997d3b83920ae36",
-    "ukuran": 13810130
+    "nama": "database-v3.0.1.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.1/database-v3.0.1.zip",
+    "sha256": "1f1c4dcf04d835dfecd7aabe51ad53bad5adbbf5e7d50308c82b8facb3d8c810",
+    "ukuran": 13894121
   },
   "hitungan": {
-    "kosakata": 49924,
+    "kosakata": 49925,
     "grammar": 1000,
     "pelajaran": 82,
     "listening": 500,
     "reading": 500,
-    "bank_soal": 11649,
+    "bank_soal": 11690,
     "kanji": 13108,
-    "coretan": 2500,
-    "segmentasi": 7523
+    "coretan": 2604,
+    "segmentasi": 7526
   },
-  "catatan": "Database v3.0.0 format tetap 4: perbaikan 20 item verifikasi 27 Des 2026, pembahasan_id lengkap, Listening natural, Reading kutipan/absolut bersih. update.json tetap memuat entri database legacy v1.4.1 format 3 untuk program lama."
+  "catatan": "Database v3.0.1 format tetap 4: perbaikan 25 item satu rangkaian 27 Des 2026, grammar materi array objek dan modul_pra_n5 gabungan (consumer program >= 0.14.13, Space disesuaikan rangkaian yang sama). update.json tetap memuat entri database legacy v1.4.1 format 3 untuk program lama."
 }
