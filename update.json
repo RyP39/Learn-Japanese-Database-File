@@ -1,0 +1,44 @@
+{
+  "versi": "0.14.14",
+  "database": {
+    "versi": "1.4.1",
+    "jumlah": 20000,
+    "format": 3,
+    "program_min": "0.12.0"
+  },
+  "database_paket": {
+    "versi": "3.0.2",
+    "format": 4,
+    "program_min": "0.14.14",
+    "penunjuk": "database-v2.json",
+    "penunjuk_url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/database-v2.json",
+    "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.2/manifest.json",
+    "catatan": "Entri database di atas sengaja tetap legacy v1.4.1 selama transisi: aplikasi lama hanya mengambil program 0.14.14 dulu dan tidak diminta membaca format 4. Program 0.14.14 mulai dengan paket v3.0.2 terbundel, lalu update database berikutnya lewat database-v2.json dan launcher PC/Android native."
+  },
+  "berkas": {
+    "windows": {
+      "nama": "Learn-Japanese-Update-v0.14.14.zip",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.14/Learn-Japanese-Update-v0.14.14.zip",
+      "sha256": "b0cee6914180ca870974fdaf05221320b5f577dfb11459e634f5c552aeb49111",
+      "ukuran": 14607073
+    },
+    "apk": {
+      "nama": "Learn-Japanese-Android-v0.14.14.apk",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.14/Learn-Japanese-Android-v0.14.14.apk",
+      "sha256": "6d5a6d0cc1830052d1ff2f9fc64cb451ef334247f171d5dacd8c616d3bb82fff",
+      "ukuran": 18254044
+    },
+    "vocabulary": {
+      "nama": "vocabulary.json",
+      "url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/vocabulary.json",
+      "sha256": "f02132a2dbe3399b5097ecb8b6a5622a620f753d9de04cc1d6d88c81c0d8e8f4",
+      "ukuran": 8757664
+    },
+    "kosakata": {
+      "nama": "kosakata.json",
+      "url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/kosakata.json",
+      "sha256": "f02132a2dbe3399b5097ecb8b6a5622a620f753d9de04cc1d6d88c81c0d8e8f4",
+      "ukuran": 8757664
+    }
+  }
+}
