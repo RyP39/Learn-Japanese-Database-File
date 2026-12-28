@@ -1,5 +1,5 @@
 {
-  "versi": "0.14.16",
+  "versi": "0.14.17",
   "database": {
     "versi": "1.4.1",
     "jumlah": 20000,
@@ -7,26 +7,26 @@
     "program_min": "0.12.0"
   },
   "database_paket": {
-    "versi": "3.0.5",
+    "versi": "3.0.6",
     "format": 4,
-    "program_min": "0.14.16",
+    "program_min": "0.14.17",
     "penunjuk": "database-v2.json",
     "penunjuk_url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/database-v2.json",
-    "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.5/manifest.json",
-    "catatan": "Entri database di atas sengaja tetap legacy v1.4.1 selama transisi: aplikasi lama hanya mengambil program 0.14.16 dulu dan tidak diminta membaca format 4. Program 0.14.16 mulai dengan paket v3.0.5 terbundel, lalu update database berikutnya lewat database-v2.json dan launcher PC/Android native."
+    "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.6/manifest.json",
+    "catatan": "Entri database di atas tetap legacy v1.4.1 selama transisi: aplikasi lama hanya mengambil program 0.14.17 dulu dan tidak membaca format 4. Program 0.14.17 mula-mula dengan paket v3.0.6 terbundel, lalu update database berikutnya lewat database-v2.json dan launcher PC/Android native."
   },
   "berkas": {
     "windows": {
-      "nama": "Learn-Japanese-Update-v0.14.16.zip",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.16/Learn-Japanese-Update-v0.14.16.zip",
-      "sha256": "48ee8d67c3e3b5a1cac1912999ee5580fed0ed43ebb8a4b2a97d2270deed4932",
-      "ukuran": 15334392
+      "nama": "Learn-Japanese-Update-v0.14.17.zip",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.17/Learn-Japanese-Update-v0.14.17.zip",
+      "sha256": "2bfdf476bc810b8d6cdffcec6153a9b78c6fd7f9151d5b8f62e7dd113a3dd22f",
+      "ukuran": 15344053
     },
     "apk": {
-      "nama": "Learn-Japanese-Android-v0.14.16.apk",
-      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.16/Learn-Japanese-Android-v0.14.16.apk",
-      "sha256": "f11544bd0dbbe219779228d39769fdf7314a7db9f1aa20eb42fd35ebbad804db",
-      "ukuran": 18979084
+      "nama": "Learn-Japanese-Android-v0.14.17.apk",
+      "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.17/Learn-Japanese-Android-v0.14.17.apk",
+      "sha256": "37aba34227e64c7a719e37baaa1eca654e7c753e62cff44db9f831d220ae76f7",
+      "ukuran": 18988310
     },
     "vocabulary": {
       "nama": "vocabulary.json",
