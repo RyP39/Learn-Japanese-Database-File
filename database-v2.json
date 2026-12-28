@@ -1,17 +1,17 @@
 {
-  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.14)",
-  "versi": "3.0.2",
+  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.15)",
+  "versi": "3.0.3",
   "format": 4,
-  "program_min": "0.14.14",
-  "tag": "database-v3.0.2",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.2",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.2/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.2/",
+  "program_min": "0.14.15",
+  "tag": "database-v3.0.3",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.3",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.3/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.3/",
   "zip": {
-    "nama": "database-v3.0.2.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.2/database-v3.0.2.zip",
-    "sha256": "472139d53230c835a55cdcdb7bd143c46bfa37e99296d4172b34d11a7f89a1c7",
-    "ukuran": 13925882
+    "nama": "database-v3.0.3.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.3/database-v3.0.3.zip",
+    "sha256": "5a134a41d7777a1ee6634d35bcba6ad867f93a7100a8539551bfa242e2bcbcdf",
+    "ukuran": 14771027
   },
   "hitungan": {
     "kosakata": 49913,
@@ -22,7 +22,7 @@
     "bank_soal": 11690,
     "kanji": 13108,
     "coretan": 2604,
-    "segmentasi": 7525
+    "segmentasi": 7524
   },
-  "catatan": "Database v3.0.2 sapu bersih natural konteks 27 Des 2026: Listening/Reading/bank soal ditulis ulang satu situasi mengalir, contoh kosakata/grammar/materi dan Menyusun Kata/Kalimat disapu, kosakata diperiksa manual arti/bacaan/contoh (49913 entri, 12 duplikat kata+kana digabung). Konsumen program >= 0.14.14, Space disesuaikan rangkaian yang sama. update.json tetap memuat entri database legacy v1.4.1 format 3 untuk program lama."
+  "catatan": "Database v3.0.3 perbaikan natural semua permukaan 28 Des 2026: Listening/Reading/soal/kosakata/grammar/materi/practice/kanji/kana/segmentasi, pola internet isi orisinal, bukan peninjauan penutur asli. Konsumen program >= 0.14.15, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama."
 }
