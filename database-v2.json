@@ -1,17 +1,17 @@
 {
-  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.19)",
-  "versi": "3.0.8",
+  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.20)",
+  "versi": "3.0.9",
   "format": 4,
-  "program_min": "0.14.19",
-  "tag": "database-v3.0.8",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.8",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.8/manifest.json",
-  "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.8/",
+  "program_min": "0.14.20",
+  "tag": "database-v3.0.9",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.9",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.9/manifest.json",
+  "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.9/",
   "zip": {
-    "nama": "database-v3.0.8.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.8/database-v3.0.8.zip",
-    "sha256": "87983b53a47defa27f27ebe8191183a2d317d44d8358516450c13c116485d613",
-    "ukuran": 15103784
+    "nama": "database-v3.0.9.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.9/database-v3.0.9.zip",
+    "sha256": "2390ff2f776fc8bdaa0b8f7f5055c1e55d5178a99671d411ee0942de8b8b2ada",
+    "ukuran": 15103961
   },
   "hitungan": {
     "kosakata": 49913,
@@ -24,5 +24,5 @@
     "coretan": 2606,
     "segmentasi": 7524
   },
-  "catatan": "Database v3.0.8 28 Des 2026: 38 kelompok dibereskan (Listening/Reading/bank bocor judul 0 bias ketat 0 absolut 61 negasi 1.144 sisa isi, kosakata/grammar/materi +75 soal bank 11.765 label pool 1.511, kanji/kana/segmentasi label kosong 189 berkategori coretan 2.606). Validator TARGET_V308 SAH, audit_v308 BERSIH. Bukan peninjauan penutur asli. Konsumen program >= 0.14.19, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama. Rollback tidak ada; jalan keluar versi maju."
+  "catatan": "Database v3.0.9 28 Des 2026: koreksi definisi klaim_space segmentasi ke pool target consumer nyata program+Space (Dasar 55/69, Siap 50/61, N5 55/61, N4 57/57, N3 61/62, N2 58/59, N1 58/58; belum tercakup 33 beralasan, 明/昨 tetap luar pool Dasar). Validator TARGET_V309 SAH, audit_v309 BERSIH. Isi lain sama v3.0.8 (bank 11.765, coretan 2.606). Bukan peninjauan penutur asli. Konsumen program >= 0.14.20, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama. Rollback tidak ada; jalan keluar versi maju."
 }
