@@ -1,28 +1,29 @@
 {
-  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.20)",
-  "versi": "3.0.9",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.1.1/",
+  "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.1.1/",
+  "catatan": "Database v3.1.1 28 Des 2026: integrasi patch-manual-a/b/c dari v3.1.0 (56 promosi arti, comprehension ID 956/956, 6 isian label/bacaan; label popup kosong 186). Sisa antrean arti nominal 6.387/9.290 belum dibaca manual, bukan klaim manual semua/bersih/penutur asli; sisa lengkap laporan-sisa-70.md. Konsumen program >= 0.14.21, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama. Rollback tidak ada; jalan keluar versi maju.",
   "format": 4,
-  "program_min": "0.14.20",
-  "tag": "database-v3.0.9",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.9",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.9/manifest.json",
-  "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.9/",
-  "zip": {
-    "nama": "database-v3.0.9.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.9/database-v3.0.9.zip",
-    "sha256": "2390ff2f776fc8bdaa0b8f7f5055c1e55d5178a99671d411ee0942de8b8b2ada",
-    "ukuran": 15103961
-  },
   "hitungan": {
-    "kosakata": 49913,
-    "grammar": 1000,
-    "pelajaran": 82,
-    "listening": 500,
-    "reading": 500,
-    "bank_soal": 11765,
-    "kanji": 13108,
+    "bank_soal": 11850,
     "coretan": 2606,
+    "grammar": 1000,
+    "kanji": 13108,
+    "kosakata": 49913,
+    "listening": 500,
+    "pelajaran": 82,
+    "reading": 500,
     "segmentasi": 7524
   },
-  "catatan": "Database v3.0.9 28 Des 2026: koreksi definisi klaim_space segmentasi ke pool target consumer nyata program+Space (Dasar 55/69, Siap 50/61, N5 55/61, N4 57/57, N3 61/62, N2 58/59, N1 58/58; belum tercakup 33 beralasan, 明/昨 tetap luar pool Dasar). Validator TARGET_V309 SAH, audit_v309 BERSIH. Isi lain sama v3.0.8 (bank 11.765, coretan 2.606). Bukan peninjauan penutur asli. Konsumen program >= 0.14.20, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama. Rollback tidak ada; jalan keluar versi maju."
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.1.1/manifest.json",
+  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.21)",
+  "program_min": "0.14.21",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.1.1",
+  "tag": "database-v3.1.1",
+  "versi": "3.1.1",
+  "zip": {
+    "nama": "database-v3.1.1.zip",
+    "sha256": "32a8af2ed252af95e9352bb5e80564e5e25f571ca637e3f9d6c15a3211c0f738",
+    "ukuran": 15382171,
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.1.1/database-v3.1.1.zip"
+  }
 }
