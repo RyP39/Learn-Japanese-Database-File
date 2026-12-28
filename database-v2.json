@@ -1,17 +1,17 @@
 {
-  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.15)",
-  "versi": "3.0.3",
+  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.16)",
+  "versi": "3.0.5",
   "format": 4,
-  "program_min": "0.14.15",
-  "tag": "database-v3.0.3",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.3",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.3/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.3/",
+  "program_min": "0.14.16",
+  "tag": "database-v3.0.5",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.5",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.5/manifest.json",
+  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.5/",
   "zip": {
-    "nama": "database-v3.0.3.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.3/database-v3.0.3.zip",
-    "sha256": "5a134a41d7777a1ee6634d35bcba6ad867f93a7100a8539551bfa242e2bcbcdf",
-    "ukuran": 14771027
+    "nama": "database-v3.0.5.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.5/database-v3.0.5.zip",
+    "sha256": "b4ffaf7c89cf7dbbfb3d23dcd3ebab0404e96878603eab0429fc06074adf1cf3",
+    "ukuran": 14649069
   },
   "hitungan": {
     "kosakata": 49913,
@@ -24,5 +24,5 @@
     "coretan": 2604,
     "segmentasi": 7524
   },
-  "catatan": "Database v3.0.3 perbaikan natural semua permukaan 28 Des 2026: Listening/Reading/soal/kosakata/grammar/materi/practice/kanji/kana/segmentasi, pola internet isi orisinal, bukan peninjauan penutur asli. Konsumen program >= 0.14.15, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama."
+  "catatan": "Database v3.0.5 28 Des 2026: arti Inggris kanji penuh, Reading 36 kunci kesimpulan, grammar contoh kedua 1000/1000, contoh kosakata unik, bias panjang kunci >1,2x nol. Bukan peninjauan penutur asli. Konsumen program >= 0.14.16, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama."
 }
