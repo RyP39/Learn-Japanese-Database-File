@@ -1,17 +1,17 @@
 {
-  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.18)",
-  "versi": "3.0.7",
+  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.19)",
+  "versi": "3.0.8",
   "format": 4,
-  "program_min": "0.14.18",
-  "tag": "database-v3.0.7",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.7",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.7/manifest.json",
-  "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.7/",
+  "program_min": "0.14.19",
+  "tag": "database-v3.0.8",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.8",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.8/manifest.json",
+  "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.8/",
   "zip": {
-    "nama": "database-v3.0.7.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.7/database-v3.0.7.zip",
-    "sha256": "ed2923566ab6f41d596f13f7785f674bdcceeeaf8b9ed0f454b193e38172c4f1",
-    "ukuran": 14662303
+    "nama": "database-v3.0.8.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.8/database-v3.0.8.zip",
+    "sha256": "87983b53a47defa27f27ebe8191183a2d317d44d8358516450c13c116485d613",
+    "ukuran": 15103784
   },
   "hitungan": {
     "kosakata": 49913,
@@ -19,10 +19,10 @@
     "pelajaran": 82,
     "listening": 500,
     "reading": 500,
-    "bank_soal": 11690,
+    "bank_soal": 11765,
     "kanji": 13108,
-    "coretan": 2604,
+    "coretan": 2606,
     "segmentasi": 7524
   },
-  "catatan": "Database v3.0.7 28 Des 2026: pengecoh grammar kelas B/C diganti bentuk mustahil, promosi urutan arti kosakata 346, label popup 20 terisi kata pembawa cek internet + 189 tetap kosong beralasan terverifikasi, contoh 投稿 blog. Bukan peninjauan penutur asli. Konsumen program >= 0.14.18, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama."
+  "catatan": "Database v3.0.8 28 Des 2026: 38 kelompok dibereskan (Listening/Reading/bank bocor judul 0 bias ketat 0 absolut 61 negasi 1.144 sisa isi, kosakata/grammar/materi +75 soal bank 11.765 label pool 1.511, kanji/kana/segmentasi label kosong 189 berkategori coretan 2.606). Validator TARGET_V308 SAH, audit_v308 BERSIH. Bukan peninjauan penutur asli. Konsumen program >= 0.14.19, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama. Rollback tidak ada; jalan keluar versi maju."
 }
