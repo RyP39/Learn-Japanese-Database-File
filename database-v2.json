@@ -1,17 +1,17 @@
 {
-  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.16)",
-  "versi": "3.0.5",
+  "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.17)",
+  "versi": "3.0.6",
   "format": 4,
-  "program_min": "0.14.16",
-  "tag": "database-v3.0.5",
-  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.5",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.5/manifest.json",
-  "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.5/",
+  "program_min": "0.14.17",
+  "tag": "database-v3.0.6",
+  "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.0.6",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.6/manifest.json",
+  "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.6/",
   "zip": {
-    "nama": "database-v3.0.5.zip",
-    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.5/database-v3.0.5.zip",
-    "sha256": "b4ffaf7c89cf7dbbfb3d23dcd3ebab0404e96878603eab0429fc06074adf1cf3",
-    "ukuran": 14649069
+    "nama": "database-v3.0.6.zip",
+    "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.0.6/database-v3.0.6.zip",
+    "sha256": "26ae6c054d602fb982e730e08c109ba950db0e4a469a12252584c1297a5de463",
+    "ukuran": 14657978
   },
   "hitungan": {
     "kosakata": 49913,
@@ -24,5 +24,5 @@
     "coretan": 2604,
     "segmentasi": 7524
   },
-  "catatan": "Database v3.0.5 28 Des 2026: arti Inggris kanji penuh, Reading 36 kunci kesimpulan, grammar contoh kedua 1000/1000, contoh kosakata unik, bias panjang kunci >1,2x nol. Bukan peninjauan penutur asli. Konsumen program >= 0.14.16, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama."
+  "catatan": "Database v3.0.6 28 Des 2026: posisi jawaban grammar seimbang 250 per posisi, pengecoh sinonim sejati diganti, label popup contoh kosong 209 tidak layak beralasan, kumulatif_materi_dari segmentasi, kurasi urutan arti kosakata JLPT. Bukan peninjauan penutur asli. Konsumen program >= 0.14.17, Space database yang sama. update.json tetap entri database legacy v1.4.1 format 3 untuk program lama."
 }
