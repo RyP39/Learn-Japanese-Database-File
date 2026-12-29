@@ -1,7 +1,7 @@
 # Lisensi Data
 
-Paket database v3.1.4 format 4 (29 Desember 2026, repo publik
-RyP39/Learn-Japanese-Database-File, tag `database-v3.1.4`,
+Paket database v3.2.0 format 4 (29 Desember 2026, repo publik
+RyP39/Learn-Japanese-Database-File, tag `database-v3.2.0`,
 penunjuk `database-v2.json`) memuat atribusi lengkap di
 `manifest.json` dan meta tiap berkas. Database lama v1.4.1
 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap
@@ -9,7 +9,7 @@ ada untuk program lama; `update.json` tetap menunjuknya. Rilis
 database lama tidak disimpan sebagai rollback: bila versi ini
 bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
 
-- Kosakata 49.913 kata dan arti bahasa Inggris berasal dari
+- Kosakata 11.245 kata dan arti bahasa Inggris berasal dari
   **JMdict** oleh Electronic Dictionary Research and Development
   Group (**EDRDG**), lisensi **CC BY-SA 4.0**. Atribusi ini wajib
   tampil di aplikasi/Space (Pengaturan → Tentang / Sumber Data)
@@ -20,25 +20,25 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   Jonathan Waller (tanos.co.uk) via open-anki-jlpt-decks; JLPT
   tidak menerbitkan daftar resmi kosakata sejak 2010. Kata di
   luar daftar itu ditandai **Umum**, bukan tingkat JLPT.
-- Data kanji 13.108 (cara baca on/kun, arti Inggris, goresan,
+- Data kanji 2.095 (cara baca on/kun, arti Inggris, goresan,
   grade) berasal dari **KANJIDIC2** oleh EDRDG, lisensi
   **CC BY-SA 4.0**, berkas paket `kanji.json`. Atribusi tampil
   di aplikasi/Space.
-- Materi Dasar/Siap N5/topik N5–N1, 1.000 pola tata bahasa,
+- Materi Dasar/Siap N5/topik N5–N1, 945 pola tata bahasa,
   listening, reading, dan bank soal ditulis orisinal untuk
   Learn-Japanese / Space Belajar Jepang; tingkat JLPT
   pola/materi adalah perkiraan kurikulum, bukan daftar resmi,
   dan soal bukan soal ujian JLPT resmi.
-- Arti bahasa Indonesia (kosakata 49.913 `arti_id`, pasangan
+- Arti bahasa Indonesia (kosakata 11.245 `arti_id`, pasangan
   Indonesia/Inggris materi, bank soal, listening, reading,
-  practice, grammar, kanji, kana; database v3.1.4) adalah
+  practice, grammar, kanji, kana; database v3.2.0) adalah
   terjemahan batch orisinal untuk database ini, diterjemahkan
   dari arti Inggris JMdict + konteks kata/kana. Sumber kamus
   Jepang–Indonesia eksternal dievaluasi 25 Desember 2026 tetapi
   **tidak ada data dari sumber-sumber itu yang diimpor** ke paket
   ini, jadi tidak ada atribusi tambahan untuk mereka. Terjemahan
   batch ini bukan review penutur asli.
-- Data urutan goresan 7.193 karakter kana/kanji: 6.667 karakter berasal dari
+- Data urutan goresan 2.459 karakter kana/kanji: 2.352 karakter berasal dari
   **KanjiVG** oleh Ulrich Apel (https://kanjivg.tagaini.net),
   rilis r20250816, lisensi **CC BY-SA 3.0**. Berkas turunan paket
   `coretan.json` berlisensi CC BY-SA 3.0 yang sama. Atribusi
@@ -47,7 +47,7 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   **Wiktionary** (CC BY-SA), **Unicode Unihan**, dan kamus
   klasik domain publik; gloss Indonesia dirumuskan ulang, bukan
   disalin.
-- Bacaan on/kun pengisi kekosongan KANJIDIC2 (1.262 kanji, field
+- Bacaan on/kun pengisi kekosongan KANJIDIC2 (226 kanji, field
   `bacaan_sumber_unihan`) berasal dari **Unicode Unihan Database**
   (kJapanese, Unicode 18.0.0, © 2026 Unicode, Inc.), lisensi
   **Unicode License v3** (https://www.unicode.org/terms_of_use.html):
@@ -55,7 +55,7 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   hak cipta dan izin ini serta atribusi sumber. Data kJapanese
   Unihan bersumber dari Moji Joho Kiban / CITPC yang dilisensikan
   ke Unicode.
-- Coretan tambahan 526 kanji kamus (daftar aksara di
+- Coretan tambahan 107 kanji kamus (daftar aksara di
   `coretan.json` meta `aksara_animcjk`) berasal dari **AnimCJK**
   (parsimonhi/animCJK, graphicsJa; turunan MakeMeAHanzi dan font
   Arphic PL KaitiM GB/Big5), lisensi **Arphic Public License**
@@ -66,7 +66,7 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   disertakan dalam setiap salinan; atribusi AnimCJK/Arphic tampil
   di aplikasi/Space. Coretan KanjiVG di atas tetap CC BY-SA 3.0;
   kedua lisensi berlaku per aksara sesuai daftarnya.
-- Contoh kata label popup radikal (53 entri) dan 嘗て/一旒/个
+- Contoh kata label popup radikal (19 entri) dan 嘗て/一旒/个
   berasal dari **JMdict penuh** (EDRDG, CC BY-SA 4.0) kata nama
   radikal Jepang; nama radikal `nama_radikal` 108 kanji berasal
   dari **KANJIDIC2** `rad_name` (EDRDG, CC BY-SA 4.0).
@@ -133,3 +133,25 @@ Legal Terms
 
 8. DAMAGES WAIVER
    UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, IN NO EVENT WILL ANY COPYRIGHTT HOLDERS, OR OTHER PARTIES WHO MAY COPY, MODIFY OR REDISTRIBUTE THE FONT AS PERMITTED ABOVE, BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE FONT (INCLUDING BUT NOT LIMITED TO PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS INTERRUPTION), EVEN IF SUCH HOLDERS OR OTHER PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+- Data pitch accent (nomor aksen per kata) berasal dari **kanjium**
+  (https://github.com/mifunetoshiro/kanjium), lisensi **CC BY-SA 4.0**;
+  data turunan pitch berlisensi sama. Atribusi wajib tampil di
+  aplikasi/Space (Tentang / Sumber Data): "The pitch accent notation,
+  verb particle data, phonetics, homonyms and other additions or
+  modifications to EDICT, KANJIDIC or KRADFILE were provided by Uros O.
+  through his free database."
+- Data pitch accent pengisi (nomor aksen per kata untuk kata yang kosong
+  di kanjium) berasal dari **UniDic kana-accent 2.1.2** (National Institute
+  for Japanese Language and Linguistics / UniDic Consortium,
+  https://unidic.ninjal.ac.jp/), dipakai di bawah **BSD-3-Clause**
+  (dipilih dari triple-license GPL/LGPL/BSD): Copyright (c) 2011-2013,
+  The UniDic Consortium. Redistribution and use in source and binary forms,
+  with or without modification, are permitted provided the copyright
+  notice, conditions, and disclaimer are retained; neither the name of
+  the UniDic Consortium nor contributor names may be used to endorse
+  derived products without prior written permission.
+- Sebagian nomor aksen, gloss verifikasi, dan potongan ruby berasal dari
+  **English Wiktionary** (https://en.wiktionary.org/), lisensi
+  **CC BY-SA 4.0**; data turunan bagian itu berlisensi sama. Halaman dan
+  revid per kata tercatat di patch referensi-kosong naik-inti 2026-12-29.
