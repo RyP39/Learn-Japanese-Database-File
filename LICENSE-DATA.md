@@ -1,7 +1,7 @@
 # Lisensi Data
 
-Paket database v3.2.1 format 4 (29 Desember 2026, repo publik
-RyP39/Learn-Japanese-Database-File, tag `database-v3.2.1`,
+Paket database v3.2.2 format 4 (29 Desember 2026, repo publik
+RyP39/Learn-Japanese-Database-File, tag `database-v3.2.2`,
 penunjuk `database-v2.json`) memuat atribusi lengkap di
 `manifest.json` dan meta tiap berkas. Database lama v1.4.1
 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap
@@ -9,7 +9,7 @@ ada untuk program lama; `update.json` tetap menunjuknya. Rilis
 database lama tidak disimpan sebagai rollback: bila versi ini
 bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
 
-- Kosakata 11.245 kata dan arti bahasa Inggris berasal dari
+- Kosakata 11.251 kata dan arti bahasa Inggris berasal dari
   **JMdict** oleh Electronic Dictionary Research and Development
   Group (**EDRDG**), lisensi **CC BY-SA 4.0**. Atribusi ini wajib
   tampil di aplikasi/Space (Pengaturan → Tentang / Sumber Data)
@@ -36,9 +36,9 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   Learn-Japanese / Space Belajar Jepang; tingkat JLPT
   pola/materi adalah perkiraan kurikulum, bukan daftar resmi,
   dan soal bukan soal ujian JLPT resmi.
-- Arti bahasa Indonesia (kosakata 11.245 `arti_id`, pasangan
+- Arti bahasa Indonesia (kosakata 11.251 `arti_id`, pasangan
   Indonesia/Inggris materi, bank soal, listening, reading,
-  practice, grammar, kanji, kana; database v3.2.1) adalah
+  practice, grammar, kanji, kana; database v3.2.2) adalah
   terjemahan batch orisinal untuk database ini, diterjemahkan
   dari arti Inggris JMdict + konteks kata/kana. Sumber kamus
   Jepang–Indonesia eksternal dievaluasi 25 Desember 2026 tetapi
