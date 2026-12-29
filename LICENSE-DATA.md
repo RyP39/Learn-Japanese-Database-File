@@ -1,7 +1,7 @@
 # Lisensi Data
 
-Paket database v3.2.0 format 4 (29 Desember 2026, repo publik
-RyP39/Learn-Japanese-Database-File, tag `database-v3.2.0`,
+Paket database v3.2.1 format 4 (29 Desember 2026, repo publik
+RyP39/Learn-Japanese-Database-File, tag `database-v3.2.1`,
 penunjuk `database-v2.json`) memuat atribusi lengkap di
 `manifest.json` dan meta tiap berkas. Database lama v1.4.1
 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap
@@ -16,6 +16,13 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   dan data turunan berlisensi sama.
 - Contoh kalimat dari **Tatoeba** melalui JMdict examples
   (CC BY 2.0 FR / CC BY-SA sesuai kalimatnya).
+- Potongan bacaan per kanji (segmentasi) dicek silang terhadap
+  **JmdictFurigana** 2.3.1+2026-12-25 oleh **Doublevil**
+  (https://github.com/Doublevil/JmdictFurigana), data turunan
+  JMdict (EDRDG) berlisensi **CC BY-SA 4.0**; entri yang dibuka
+  menjadi `boleh_soal_target=true` sesudah cek silang itu
+  berprovenans per entri di `segmentasi.json`. Atribusi
+  Doublevil/JMdict-EDRDG wajib tampil di aplikasi/Space.
 - Pemetaan tingkat JLPT adalah perkiraan kurikulum dari daftar
   Jonathan Waller (tanos.co.uk) via open-anki-jlpt-decks; JLPT
   tidak menerbitkan daftar resmi kosakata sejak 2010. Kata di
@@ -31,7 +38,7 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   dan soal bukan soal ujian JLPT resmi.
 - Arti bahasa Indonesia (kosakata 11.245 `arti_id`, pasangan
   Indonesia/Inggris materi, bank soal, listening, reading,
-  practice, grammar, kanji, kana; database v3.2.0) adalah
+  practice, grammar, kanji, kana; database v3.2.1) adalah
   terjemahan batch orisinal untuk database ini, diterjemahkan
   dari arti Inggris JMdict + konteks kata/kana. Sumber kamus
   Jepang–Indonesia eksternal dievaluasi 25 Desember 2026 tetapi
