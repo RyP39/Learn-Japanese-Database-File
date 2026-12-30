@@ -1,7 +1,7 @@
 # Lisensi Data
 
-Paket database v3.2.2 format 4 (29 Desember 2026, repo publik
-RyP39/Learn-Japanese-Database-File, tag `database-v3.2.2`,
+Paket database v3.2.16 format 4 (30 Desember 2026, repo publik
+RyP39/Learn-Japanese-Database-File, tag `database-v3.2.16`,
 penunjuk `database-v2.json`) memuat atribusi lengkap di
 `manifest.json` dan meta tiap berkas. Database lama v1.4.1
 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap
@@ -9,7 +9,7 @@ ada untuk program lama; `update.json` tetap menunjuknya. Rilis
 database lama tidak disimpan sebagai rollback: bila versi ini
 bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
 
-- Kosakata 11.251 kata dan arti bahasa Inggris berasal dari
+- Kosakata 11.469 kata dan arti bahasa Inggris berasal dari
   **JMdict** oleh Electronic Dictionary Research and Development
   Group (**EDRDG**), lisensi **CC BY-SA 4.0**. Atribusi ini wajib
   tampil di aplikasi/Space (Pengaturan → Tentang / Sumber Data)
@@ -27,7 +27,7 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   Jonathan Waller (tanos.co.uk) via open-anki-jlpt-decks; JLPT
   tidak menerbitkan daftar resmi kosakata sejak 2010. Kata di
   luar daftar itu ditandai **Umum**, bukan tingkat JLPT.
-- Data kanji 2.095 (cara baca on/kun, arti Inggris, goresan,
+- Data kanji 2.094 (cara baca on/kun, arti Inggris, goresan,
   grade) berasal dari **KANJIDIC2** oleh EDRDG, lisensi
   **CC BY-SA 4.0**, berkas paket `kanji.json`. Atribusi tampil
   di aplikasi/Space.
@@ -36,16 +36,16 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   Learn-Japanese / Space Belajar Jepang; tingkat JLPT
   pola/materi adalah perkiraan kurikulum, bukan daftar resmi,
   dan soal bukan soal ujian JLPT resmi.
-- Arti bahasa Indonesia (kosakata 11.251 `arti_id`, pasangan
+- Arti bahasa Indonesia (kosakata 11.469 `arti_id`, pasangan
   Indonesia/Inggris materi, bank soal, listening, reading,
-  practice, grammar, kanji, kana; database v3.2.2) adalah
+  practice, grammar, kanji, kana; database v3.2.16) adalah
   terjemahan batch orisinal untuk database ini, diterjemahkan
   dari arti Inggris JMdict + konteks kata/kana. Sumber kamus
   Jepang–Indonesia eksternal dievaluasi 25 Desember 2026 tetapi
   **tidak ada data dari sumber-sumber itu yang diimpor** ke paket
   ini, jadi tidak ada atribusi tambahan untuk mereka. Terjemahan
   batch ini bukan review penutur asli.
-- Data urutan goresan 2.459 karakter kana/kanji: 2.352 karakter berasal dari
+- Data urutan goresan 2.458 karakter kana/kanji: 2.352 karakter berasal dari
   **KanjiVG** oleh Ulrich Apel (https://kanjivg.tagaini.net),
   rilis r20250816, lisensi **CC BY-SA 3.0**. Berkas turunan paket
   `coretan.json` berlisensi CC BY-SA 3.0 yang sama. Atribusi
@@ -67,7 +67,7 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   (parsimonhi/animCJK, graphicsJa; turunan MakeMeAHanzi dan font
   Arphic PL KaitiM GB/Big5), lisensi **Arphic Public License**
   (APL). Path paket adalah turunan median AnimCJK yang dihaluskan
-  dan diskalakan ke viewBox 109 (diubah 29 Desember 2026,
+  dan diskalakan ke viewBox 109 (diubah 30 Desember 2026,
   patch-v314-c); turunan itu tersedia bebas di bawah APL yang
   sama. Teks APL utuh ada di lampiran berkas ini dan wajib ikut
   disertakan dalam setiap salinan; atribusi AnimCJK/Arphic tampil
@@ -159,6 +159,17 @@ Legal Terms
   the UniDic Consortium nor contributor names may be used to endorse
   derived products without prior written permission.
 - Sebagian nomor aksen, gloss verifikasi, dan potongan ruby berasal dari
-  **English Wiktionary** (https://en.wiktionary.org/), lisensi
+  **Wiktionary** edisi Inggris/Prancis/Tionghoa (https://en.wiktionary.org/, https://fr.wiktionary.org/, https://zh.wiktionary.org/), lisensi
   **CC BY-SA 4.0**; data turunan bagian itu berlisensi sama. Halaman dan
-  revid per kata tercatat di patch referensi-kosong naik-inti 2026-12-29.
+  revid per kata tercatat di patch referensi-kosong naik-inti 2026-12-29
+  dan sidecar perbaikan7 pitch-mungkin.json 2026-12-30.
+- Data pitch accent pengisi tambahan (31 kata perbaikan 7) berasal dari
+  **NAIST-jdic v0.1.3** (jpreprocess/naist-jdic), lisensi **BSD-3-Clause**:
+  Copyright (c) 2009 Nara Institute of Science and Technology;
+  (c) 2011-2017 The UniDic Consortium; (c) 2008-2016 Nagoya Institute
+  of Technology. Redistribution and use in source and binary forms,
+  with or without modification, are permitted provided the copyright
+  notice, conditions, and disclaimer are retained; neither the names
+  of the copyright holders nor contributor names may be used to endorse
+  derived products without prior written permission. Atribusi tampil di
+  aplikasi/Space (Tentang / Sumber Data).
