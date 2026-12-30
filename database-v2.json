@@ -1,7 +1,7 @@
 {
- "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.2.16/",
- "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.2.16/",
- "catatan": "Database v3.2.16 30 Des 2026 perbaikan 16 rilis sekali: paket inti kosakata 11.469, grammar 945, materi 82, listening/reading 500/500, bank soal 11.850, kanji 2.094, coretan 2.458, kana 251, segmentasi 10.290. Arsip terpisah arsip-v3.2.16 tidak masuk penunjuk ini. JLPT lama dan arsip gloss tuntas; sisa beralasan bernama (gerbang70 plafon 126 baris, pitch 159 kosong, segmentasi 9 tertutup, label popup 11, tanpa jmdict_id 82, grammar gabungan 16), bukan klaim bersih/live. Peninjauan penutur asli + tes perangkat dikeluarkan RyP. Konsumen program >= 0.14.29. Legacy v1.4.1 tetap. Rollback tidak ada.",
+ "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.0/",
+ "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.0/",
+ "catatan": "Database v3.3.0 30 Des 2026 perbaikan 21 rilis sekali: inti 11.469, grammar 945, materi 82, listening/reading 500/500 (monolog 24), bank 11.850, kanji 2.094, segmentasi 10.290. Arsip terpisah arsip-v3.3.0 tidak masuk penunjuk. Bukan klaim bersih/live; penutur asli + tes perangkat dikeluarkan RyP. Konsumen program >= 0.14.30. Legacy v1.4.1 tetap. Rollback tidak ada.",
  "format": 4,
  "hitungan": {
   "bank_soal": 11850,
@@ -15,16 +15,16 @@
   "reading": 500,
   "segmentasi": 10290
  },
- "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.2.16/manifest.json",
- "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.29)",
- "program_min": "0.14.29",
- "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.2.16",
- "tag": "database-v3.2.16",
- "versi": "3.2.16",
+ "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.0/manifest.json",
+ "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.30)",
+ "program_min": "0.14.30",
+ "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.3.0",
+ "tag": "database-v3.3.0",
+ "versi": "3.3.0",
  "zip": {
-  "nama": "database-v3.2.16.zip",
-  "sha256": "a053ba799c9306ae0e19506a11b474f7a194afe11c2c14db8171d7d9219ab2a1",
-  "ukuran": 10613118,
-  "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.2.16/database-v3.2.16.zip"
+  "nama": "database-v3.3.0.zip",
+  "sha256": "b8e67ae970a3dcba113b060f301f76af4643057885af562b014f473c7e9c126b",
+  "ukuran": 10616964,
+  "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.0/database-v3.3.0.zip"
  }
 }
