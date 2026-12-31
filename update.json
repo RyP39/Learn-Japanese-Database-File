@@ -1,5 +1,5 @@
 {
- "versi": "0.14.30",
+ "versi": "0.14.31",
  "database": {
   "versi": "1.4.1",
   "jumlah": 20000,
@@ -7,26 +7,26 @@
   "program_min": "0.12.0"
  },
  "database_paket": {
-  "versi": "3.3.0",
+  "versi": "3.3.8",
   "format": 4,
-  "program_min": "0.14.30",
+  "program_min": "0.14.31",
   "penunjuk": "database-v2.json",
   "penunjuk_url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/database-v2.json",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.0/manifest.json",
-  "catatan": "Entri database di atas legacy v1.4.1 format 3 untuk aplikasi lama; paket format 4 program >= 0.14.30, database-only update lewat penunjuk database-v2.json."
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.8/manifest.json",
+  "catatan": "Entri database di atas legacy v1.4.1 format 3 untuk aplikasi lama; paket format 4 program >= 0.14.31, database-only update lewat penunjuk database-v2.json."
  },
  "berkas": {
   "windows": {
-   "nama": "Learn-Japanese-Update-v0.14.30.zip",
-   "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.30/Learn-Japanese-Update-v0.14.30.zip",
-   "sha256": "eddeac2f7fff3e05ea65cf084b4148e84688ec44928c6ae05e6f695e37589614",
-   "ukuran": 11351598
+   "nama": "Learn-Japanese-Update-v0.14.31.zip",
+   "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.31/Learn-Japanese-Update-v0.14.31.zip",
+   "sha256": "a4fccd7755845f0361a541c73b0dcf1038d79698231585bddc765c348de5709a",
+   "ukuran": 11484110
   },
   "apk": {
-   "nama": "Learn-Japanese-Android-v0.14.30.apk",
-   "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.30/Learn-Japanese-Android-v0.14.30.apk",
-   "sha256": "051ed1cfbf3bccc7171e47ae8599cc2c47ebc655df44c10decf4d85aa49e31d8",
-   "ukuran": 14964213
+   "nama": "Learn-Japanese-Android-v0.14.31.apk",
+   "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.31/Learn-Japanese-Android-v0.14.31.apk",
+   "sha256": "e0c0f3848bb40ff4b29c866b3de487a81d17c64a396013c96d62074005066d79",
+   "ukuran": 15094394
   },
   "vocabulary": {
    "nama": "vocabulary.json",
