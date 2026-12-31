@@ -1,4 +1,4 @@
-c5aef40f05eba2abb2626267d0f8bdcdb0b220332e933dc75ce8d31a613f8352  Learn-Japanese-Windows-v0.14.29.zip
-38d1c31e3bee13d7c867cacd8b4d449d79674d30415df20271bce85936191142  Learn-Japanese-Update-v0.14.29.zip
-8a8e547a756f9a0c1a94c6bd0ea3224630b378cc011e7b68170b33a9788b7ce8  Learn-Japanese-Android-v0.14.29.apk
+38c1710f0feb2b87d8e7cb9eba735a22c207e2b339015a33e6dc130bbd7796d9  Learn-Japanese-Windows-v0.14.31.zip
+a4fccd7755845f0361a541c73b0dcf1038d79698231585bddc765c348de5709a  Learn-Japanese-Update-v0.14.31.zip
+e0c0f3848bb40ff4b29c866b3de487a81d17c64a396013c96d62074005066d79  Learn-Japanese-Android-v0.14.31.apk
 f02132a2dbe3399b5097ecb8b6a5622a620f753d9de04cc1d6d88c81c0d8e8f4  vocabulary-v1.4.1.json
