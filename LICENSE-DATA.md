@@ -1,13 +1,6 @@
 # Lisensi Data
 
-Paket database v3.2.16 format 4 (30 Desember 2026, repo publik
-RyP39/Learn-Japanese-Database-File, tag `database-v3.2.16`,
-penunjuk `database-v2.json`) memuat atribusi lengkap di
-`manifest.json` dan meta tiap berkas. Database lama v1.4.1
-(`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap
-ada untuk program lama; `update.json` tetap menunjuknya. Rilis
-database lama tidak disimpan sebagai rollback: bila versi ini
-bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
+Rilis perbaikan 26 database v3.3.8 format 4 (31 Desember 2026, penetapan perbaikan 22-26, program_min 0.14.31 (consumer baru wajib program 0.14.31), basis terbit v3.3.0 program v0.14.30 Space v3.3.0 perbaikan 21 di repo publik RyP39/Learn-Japanese-Database-File tag `database-v3.3.0`; penunjuk digeser terakhir sesudah rilis) memuat atribusi lengkap di `manifest.json` dan meta tiap berkas. Database lama v1.4.1 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap ada untuk program lama; `update.json` tetap menunjuknya. Rilis database lama tidak disimpan sebagai rollback: bila versi ini bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
 
 - Kosakata 11.469 kata dan arti bahasa Inggris berasal dari
   **JMdict** oleh Electronic Dictionary Research and Development
@@ -27,7 +20,7 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   Jonathan Waller (tanos.co.uk) via open-anki-jlpt-decks; JLPT
   tidak menerbitkan daftar resmi kosakata sejak 2010. Kata di
   luar daftar itu ditandai **Umum**, bukan tingkat JLPT.
-- Data kanji 2.094 (cara baca on/kun, arti Inggris, goresan,
+- Data kanji 2.097 (cara baca on/kun, arti Inggris, goresan,
   grade) berasal dari **KANJIDIC2** oleh EDRDG, lisensi
   **CC BY-SA 4.0**, berkas paket `kanji.json`. Atribusi tampil
   di aplikasi/Space.
@@ -35,17 +28,17 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   listening, reading, dan bank soal ditulis orisinal untuk
   Learn-Japanese / Space Belajar Jepang; tingkat JLPT
   pola/materi adalah perkiraan kurikulum, bukan daftar resmi,
-  dan soal bukan soal ujian JLPT resmi.
+  dan soal bukan soal ujian JLPT resmi. Pasangan keigo (`keigo_pasangan`, kurasi orisinal perbaikan 26) menautkan entri kosakata yang sudah ada di paket ini.
 - Arti bahasa Indonesia (kosakata 11.469 `arti_id`, pasangan
   Indonesia/Inggris materi, bank soal, listening, reading,
-  practice, grammar, kanji, kana; database v3.2.16) adalah
+  practice, grammar, kanji, kana; database v3.3.8) adalah
   terjemahan batch orisinal untuk database ini, diterjemahkan
   dari arti Inggris JMdict + konteks kata/kana. Sumber kamus
   Jepang–Indonesia eksternal dievaluasi 25 Desember 2026 tetapi
   **tidak ada data dari sumber-sumber itu yang diimpor** ke paket
   ini, jadi tidak ada atribusi tambahan untuk mereka. Terjemahan
   batch ini bukan review penutur asli.
-- Data urutan goresan 2.458 karakter kana/kanji: 2.352 karakter berasal dari
+- Data urutan goresan 2.461 karakter kana/kanji: 2.354 karakter berasal dari
   **KanjiVG** oleh Ulrich Apel (https://kanjivg.tagaini.net),
   rilis r20250816, lisensi **CC BY-SA 3.0**. Berkas turunan paket
   `coretan.json` berlisensi CC BY-SA 3.0 yang sama. Atribusi
@@ -73,10 +66,48 @@ bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
   disertakan dalam setiap salinan; atribusi AnimCJK/Arphic tampil
   di aplikasi/Space. Coretan KanjiVG di atas tetap CC BY-SA 3.0;
   kedua lisensi berlaku per aksara sesuai daftarnya.
-- Contoh kata label popup radikal (19 entri) dan 嘗て/一旒/个
-  berasal dari **JMdict penuh** (EDRDG, CC BY-SA 4.0) kata nama
-  radikal Jepang; nama radikal `nama_radikal` 108 kanji berasal
+- Contoh kata label popup radikal dan 嘗て/一旒/个 berasal dari
+  **JMdict penuh** (EDRDG, CC BY-SA 4.0) kata nama radikal Jepang;
+  nama radikal `nama_radikal` 14 kanji di paket inti ini berasal
   dari **KANJIDIC2** `rad_name` (EDRDG, CC BY-SA 4.0).
+
+
+- Data pitch accent (nomor aksen per kata) berasal dari **kanjium**
+  (https://github.com/mifunetoshiro/kanjium), lisensi **CC BY-SA 4.0**;
+  data turunan pitch berlisensi sama. Atribusi wajib tampil di
+  aplikasi/Space (Tentang / Sumber Data): "The pitch accent notation,
+  verb particle data, phonetics, homonyms and other additions or
+  modifications to EDICT, KANJIDIC or KRADFILE were provided by Uros O.
+  through his free database."
+- Data pitch accent pengisi (nomor aksen per kata untuk kata yang kosong
+  di kanjium) berasal dari **UniDic kana-accent 2.1.2** (National Institute
+  for Japanese Language and Linguistics / UniDic Consortium,
+  https://unidic.ninjal.ac.jp/), dipakai di bawah **BSD-3-Clause**
+  (dipilih dari triple-license GPL/LGPL/BSD): Copyright (c) 2011-2013,
+  The UniDic Consortium. Redistribution and use in source and binary forms,
+  with or without modification, are permitted provided the copyright
+  notice, conditions, and disclaimer are retained; neither the name of
+  the UniDic Consortium nor contributor names may be used to endorse
+  derived products without prior written permission.
+- Sebagian nomor aksen, gloss verifikasi, dan potongan ruby berasal dari
+  **Wiktionary** edisi Inggris/Prancis/Tionghoa (https://en.wiktionary.org/, https://fr.wiktionary.org/, https://zh.wiktionary.org/), lisensi
+  **CC BY-SA 4.0**; data turunan bagian itu berlisensi sama. Halaman dan
+  revid per kata tercatat di patch referensi-kosong naik-inti 2026-12-29
+  dan sidecar perbaikan7 pitch-mungkin.json 2026-12-30.
+- Data pitch accent pengisi tambahan (31 kata perbaikan 7) berasal dari
+  **NAIST-jdic v0.1.3** (jpreprocess/naist-jdic), lisensi **BSD-3-Clause**:
+  Copyright (c) 2009 Nara Institute of Science and Technology;
+  (c) 2011-2017 The UniDic Consortium; (c) 2008-2016 Nagoya Institute
+  of Technology. Redistribution and use in source and binary forms,
+  with or without modification, are permitted provided the copyright
+  notice, conditions, and disclaimer are retained; neither the names
+  of the copyright holders nor contributor names may be used to endorse
+  derived products without prior written permission. Atribusi tampil di
+  aplikasi/Space (Tentang / Sumber Data).
+
+- Label popup kanji (`label_popup`, 528 kanji inti): fakta kata/bacaan pendek diverifikasi terhadap **Wiktionary/Wikipedia** (CC BY-SA 4.0, Wiktionary juga GFDL) dan contoh kata radikal dari **JMdict penuh** (EDRDG, CC BY-SA 4.0); gloss dirumuskan ulang, data turunan bagian Wiktionary berlisensi sama. Atribusi tampil di aplikasi/Space.
+- Label bidang (`label_bidang`): 746 kata + 58 pola grammar berlabel kerja/bisnis/manajemen adalah label kurikulum orisinal Learn-Japanese (bukan data sumber eksternal, bukan paket/pool terpisah); tidak ada atribusi eksternal untuk label ini.
+- Gloss Indonesia lanjutan arsip (7.197 entri) adalah sidecar terpisah di luar paket inti dan arsip keputusan tetap RyP; sidecar itu tidak ikut lisensi paket ini dan tidak masuk aplikasi/Space.
 
 ---
 
@@ -140,36 +171,3 @@ Legal Terms
 
 8. DAMAGES WAIVER
    UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, IN NO EVENT WILL ANY COPYRIGHTT HOLDERS, OR OTHER PARTIES WHO MAY COPY, MODIFY OR REDISTRIBUTE THE FONT AS PERMITTED ABOVE, BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE FONT (INCLUDING BUT NOT LIMITED TO PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS INTERRUPTION), EVEN IF SUCH HOLDERS OR OTHER PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-
-- Data pitch accent (nomor aksen per kata) berasal dari **kanjium**
-  (https://github.com/mifunetoshiro/kanjium), lisensi **CC BY-SA 4.0**;
-  data turunan pitch berlisensi sama. Atribusi wajib tampil di
-  aplikasi/Space (Tentang / Sumber Data): "The pitch accent notation,
-  verb particle data, phonetics, homonyms and other additions or
-  modifications to EDICT, KANJIDIC or KRADFILE were provided by Uros O.
-  through his free database."
-- Data pitch accent pengisi (nomor aksen per kata untuk kata yang kosong
-  di kanjium) berasal dari **UniDic kana-accent 2.1.2** (National Institute
-  for Japanese Language and Linguistics / UniDic Consortium,
-  https://unidic.ninjal.ac.jp/), dipakai di bawah **BSD-3-Clause**
-  (dipilih dari triple-license GPL/LGPL/BSD): Copyright (c) 2011-2013,
-  The UniDic Consortium. Redistribution and use in source and binary forms,
-  with or without modification, are permitted provided the copyright
-  notice, conditions, and disclaimer are retained; neither the name of
-  the UniDic Consortium nor contributor names may be used to endorse
-  derived products without prior written permission.
-- Sebagian nomor aksen, gloss verifikasi, dan potongan ruby berasal dari
-  **Wiktionary** edisi Inggris/Prancis/Tionghoa (https://en.wiktionary.org/, https://fr.wiktionary.org/, https://zh.wiktionary.org/), lisensi
-  **CC BY-SA 4.0**; data turunan bagian itu berlisensi sama. Halaman dan
-  revid per kata tercatat di patch referensi-kosong naik-inti 2026-12-29
-  dan sidecar perbaikan7 pitch-mungkin.json 2026-12-30.
-- Data pitch accent pengisi tambahan (31 kata perbaikan 7) berasal dari
-  **NAIST-jdic v0.1.3** (jpreprocess/naist-jdic), lisensi **BSD-3-Clause**:
-  Copyright (c) 2009 Nara Institute of Science and Technology;
-  (c) 2011-2017 The UniDic Consortium; (c) 2008-2016 Nagoya Institute
-  of Technology. Redistribution and use in source and binary forms,
-  with or without modification, are permitted provided the copyright
-  notice, conditions, and disclaimer are retained; neither the names
-  of the copyright holders nor contributor names may be used to endorse
-  derived products without prior written permission. Atribusi tampil di
-  aplikasi/Space (Tentang / Sumber Data).
