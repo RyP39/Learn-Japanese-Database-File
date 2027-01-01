@@ -1,6 +1,6 @@
 # Lisensi Data
 
-Rilis akhir perbaikan 44 database v3.3.26 format 4 (1 Januari 2027 atas perintah RyP; data persis sama v3.3.25, hanya versi + catatan manifest/LICENSE diluruskan dari kandidat lokal perbaikan 42; penunjuk digeser sesudah program, belum digeser dalam paket ini, program_min 0.14.31) memuat atribusi lengkap di `manifest.json` dan meta tiap berkas. Database lama v1.4.1 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap ada untuk program lama. Rilis database lama tidak disimpan sebagai rollback: bila versi ini bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
+Database v3.4.0 memuat atribusi lengkap di `manifest.json` dan meta tiap berkas. Database lama v1.4.1 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap ada untuk program lama. Rilis database lama tidak disimpan sebagai rollback: bila versi ini bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
 
 - Kosakata 11.469 kata dan arti bahasa Inggris berasal dari
   **JMdict** oleh Electronic Dictionary Research and Development
@@ -31,7 +31,7 @@ Rilis akhir perbaikan 44 database v3.3.26 format 4 (1 Januari 2027 atas perintah
   dan soal bukan soal ujian JLPT resmi. Pasangan keigo (`keigo_pasangan`, kurasi orisinal perbaikan 26) menautkan entri kosakata yang sudah ada di paket ini.
 - Arti bahasa Indonesia (kosakata 11.469 `arti_id`, pasangan
   Indonesia/Inggris materi, bank soal, listening, reading,
-  practice, grammar, kanji, kana; database v3.3.26) adalah
+  practice, grammar, kanji, kana; database v3.4.0) adalah
   terjemahan batch orisinal untuk database ini, diterjemahkan
   dari arti Inggris JMdict + konteks kata/kana. Sumber kamus
   Jepang–Indonesia eksternal dievaluasi 25 Desember 2026 tetapi
