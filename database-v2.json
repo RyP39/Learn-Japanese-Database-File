@@ -1,7 +1,7 @@
 {
- "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.26/",
- "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.26/",
- "catatan": "Database v3.3.26 1 Jan 2027 rilis akhir perbaikan44 atas perintah RyP: inti 11.469, grammar 995, materi 82, listening/reading 500/500, bank 11.925, practice 1.306, kanji 2.097, segmentasi 10.291. Data persis sama v3.3.25. Arsip terpisah arsip-v3.3.26 tidak masuk penunjuk. Peninjauan penutur asli belum dilakukan; tes perangkat dikeluarkan RyP. Konsumen program >= 0.14.31. Legacy v1.4.1 tetap.",
+ "berkas_base_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.4.0/",
+ "berkas_basis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.4.0/",
+ "catatan": "Database v3.4.0 1 Jan 2027 rilis perbaikan7 atas perintah RyP: inti 11.469, grammar 995, materi 82, listening/reading 500/500, bank 11.925, practice 1.306, kanji 2.097, segmentasi 10.291. Data persis sama v3.3.26, kepala LICENSE tanpa nama format internal. Arsip terpisah arsip-v3.4.0 tidak masuk penunjuk. Peninjauan penutur asli belum dilakukan; tes perangkat dikeluarkan RyP. Konsumen program >= 0.14.31. Legacy v1.4.1 tetap.",
  "format": 4,
  "hitungan": {
   "bank_soal": 11925,
@@ -15,16 +15,16 @@
   "reading": 500,
   "segmentasi": 10291
  },
- "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.26/manifest.json",
- "nama": "Penunjuk paket database Belajar Jepang format 4 (Space Belajar Jepang + aplikasi >= 0.14.31)",
+ "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.4.0/manifest.json",
+ "nama": "Penunjuk paket database Belajar Jepang (Space Belajar Jepang + aplikasi >= 0.14.31)",
  "program_min": "0.14.31",
- "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.3.26",
- "tag": "database-v3.3.26",
- "versi": "3.3.26",
+ "rilis_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/tag/database-v3.4.0",
+ "tag": "database-v3.4.0",
+ "versi": "3.4.0",
  "zip": {
-  "nama": "database-v3.3.26.zip",
-  "sha256": "f59db8e9c86c493c0db7babbc93620458672978009fb7ec40696ac9f9665b74a",
-  "ukuran": 10802017,
-  "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.26/database-v3.3.26.zip"
+  "nama": "database-v3.4.0.zip",
+  "sha256": "dbe33d891e490085022e4ebdd5f846496a6f42b96d7c8a7b39bcfc8ccca59aad",
+  "ukuran": 10802051,
+  "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.4.0/database-v3.4.0.zip"
  }
 }
