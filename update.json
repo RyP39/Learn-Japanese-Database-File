@@ -1,5 +1,5 @@
 {
- "versi": "0.14.31",
+ "versi": "0.14.32",
  "database": {
   "versi": "1.4.1",
   "jumlah": 20000,
@@ -7,26 +7,26 @@
   "program_min": "0.12.0"
  },
  "database_paket": {
-  "versi": "3.3.8",
+  "versi": "3.3.26",
   "format": 4,
   "program_min": "0.14.31",
   "penunjuk": "database-v2.json",
   "penunjuk_url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/database-v2.json",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.8/manifest.json",
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.26/manifest.json",
   "catatan": "Entri database di atas legacy v1.4.1 format 3 untuk aplikasi lama; paket format 4 program >= 0.14.31, database-only update lewat penunjuk database-v2.json."
  },
  "berkas": {
   "windows": {
-   "nama": "Learn-Japanese-Update-v0.14.31.zip",
-   "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.31/Learn-Japanese-Update-v0.14.31.zip",
-   "sha256": "a4fccd7755845f0361a541c73b0dcf1038d79698231585bddc765c348de5709a",
-   "ukuran": 11484110
+   "nama": "Learn-Japanese-Update-v0.14.32.zip",
+   "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.32/Learn-Japanese-Update-v0.14.32.zip",
+   "sha256": "831f7f7c2616de48bad346027c5f9e2872cb8faea02c71b31ff1b6ab261d2be7",
+   "ukuran": 11560177
   },
   "apk": {
-   "nama": "Learn-Japanese-Android-v0.14.31.apk",
-   "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.31/Learn-Japanese-Android-v0.14.31.apk",
-   "sha256": "e0c0f3848bb40ff4b29c866b3de487a81d17c64a396013c96d62074005066d79",
-   "ukuran": 15094394
+   "nama": "Learn-Japanese-Android-v0.14.32.apk",
+   "url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/v0.14.32/Learn-Japanese-Android-v0.14.32.apk",
+   "sha256": "a30f3cec78988ee445d322ba7447c5005eef50ad1aef40487179edb63b1d74ca",
+   "ukuran": 15166948
   },
   "vocabulary": {
    "nama": "vocabulary.json",
