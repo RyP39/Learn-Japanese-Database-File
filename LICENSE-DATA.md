@@ -1,6 +1,6 @@
 # Lisensi Data
 
-Rilis perbaikan 26 database v3.3.8 format 4 (31 Desember 2026, penetapan perbaikan 22-26, program_min 0.14.31 (consumer baru wajib program 0.14.31), basis terbit v3.3.0 program v0.14.30 Space v3.3.0 perbaikan 21 di repo publik RyP39/Learn-Japanese-Database-File tag `database-v3.3.0`; penunjuk digeser terakhir sesudah rilis) memuat atribusi lengkap di `manifest.json` dan meta tiap berkas. Database lama v1.4.1 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap ada untuk program lama; `update.json` tetap menunjuknya. Rilis database lama tidak disimpan sebagai rollback: bila versi ini bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
+Rilis akhir perbaikan 44 database v3.3.26 format 4 (1 Januari 2027 atas perintah RyP; data persis sama v3.3.25, hanya versi + catatan manifest/LICENSE diluruskan dari kandidat lokal perbaikan 42; penunjuk digeser sesudah program, belum digeser dalam paket ini, program_min 0.14.31) memuat atribusi lengkap di `manifest.json` dan meta tiap berkas. Database lama v1.4.1 (`app/data/vocabulary.json`, `kanji.json`, `strokes.json`) tetap ada untuk program lama. Rilis database lama tidak disimpan sebagai rollback: bila versi ini bermasalah, jalan keluarnya maju ke versi berikut, bukan mundur.
 
 - Kosakata 11.469 kata dan arti bahasa Inggris berasal dari
   **JMdict** oleh Electronic Dictionary Research and Development
@@ -24,14 +24,14 @@ Rilis perbaikan 26 database v3.3.8 format 4 (31 Desember 2026, penetapan perbaik
   grade) berasal dari **KANJIDIC2** oleh EDRDG, lisensi
   **CC BY-SA 4.0**, berkas paket `kanji.json`. Atribusi tampil
   di aplikasi/Space.
-- Materi Dasar/Siap N5/topik N5–N1, 945 pola tata bahasa,
+- Materi Dasar/Siap N5/topik N5–N1, 995 pola tata bahasa,
   listening, reading, dan bank soal ditulis orisinal untuk
   Learn-Japanese / Space Belajar Jepang; tingkat JLPT
   pola/materi adalah perkiraan kurikulum, bukan daftar resmi,
   dan soal bukan soal ujian JLPT resmi. Pasangan keigo (`keigo_pasangan`, kurasi orisinal perbaikan 26) menautkan entri kosakata yang sudah ada di paket ini.
 - Arti bahasa Indonesia (kosakata 11.469 `arti_id`, pasangan
   Indonesia/Inggris materi, bank soal, listening, reading,
-  practice, grammar, kanji, kana; database v3.3.8) adalah
+  practice, grammar, kanji, kana; database v3.3.26) adalah
   terjemahan batch orisinal untuk database ini, diterjemahkan
   dari arti Inggris JMdict + konteks kata/kana. Sumber kamus
   Jepang–Indonesia eksternal dievaluasi 25 Desember 2026 tetapi
@@ -47,7 +47,7 @@ Rilis perbaikan 26 database v3.3.8 format 4 (31 Desember 2026, penetapan perbaik
   **Wiktionary** (CC BY-SA), **Unicode Unihan**, dan kamus
   klasik domain publik; gloss Indonesia dirumuskan ulang, bukan
   disalin.
-- Bacaan on/kun pengisi kekosongan KANJIDIC2 (226 kanji, field
+- Bacaan kun pengisi kekosongan KANJIDIC2 (227 kanji, field
   `bacaan_sumber_unihan`) berasal dari **Unicode Unihan Database**
   (kJapanese, Unicode 18.0.0, © 2026 Unicode, Inc.), lisensi
   **Unicode License v3** (https://www.unicode.org/terms_of_use.html):
@@ -105,8 +105,9 @@ Rilis perbaikan 26 database v3.3.8 format 4 (31 Desember 2026, penetapan perbaik
   derived products without prior written permission. Atribusi tampil di
   aplikasi/Space (Tentang / Sumber Data).
 
+- Bacaan kun表外 (hyogai) 課・区・冗・繊・府・魅・翌・塔 berasal dari **Wiktionary** Inggris/Jepang (halaman kanji itu sendiri, bentuk kanji persis), lisensi **CC BY-SA 4.0**, field `kun` + `kun_status.jenis=hyogai` di `kanji.json` (bukan kun tabel常用漢字表); data turunan berlisensi sama. Contoh label popup radikal 几（つくえ）/辰（しんのたつ） dan `nama_radikal` 乙 （おつにょう） dari nama部首 tercatat KANJIDIC2 (EDRDG, CC BY-SA 4.0) di basis.
 - Label popup kanji (`label_popup`, 528 kanji inti): fakta kata/bacaan pendek diverifikasi terhadap **Wiktionary/Wikipedia** (CC BY-SA 4.0, Wiktionary juga GFDL) dan contoh kata radikal dari **JMdict penuh** (EDRDG, CC BY-SA 4.0); gloss dirumuskan ulang, data turunan bagian Wiktionary berlisensi sama. Atribusi tampil di aplikasi/Space.
-- Label bidang (`label_bidang`): 746 kata + 58 pola grammar berlabel kerja/bisnis/manajemen adalah label kurikulum orisinal Learn-Japanese (bukan data sumber eksternal, bukan paket/pool terpisah); tidak ada atribusi eksternal untuk label ini.
+- Label bidang (`label_bidang`): 746 kata + 59 pola grammar berlabel kerja/bisnis/manajemen adalah label kurikulum orisinal Learn-Japanese (bukan data sumber eksternal, bukan paket/pool terpisah); tidak ada atribusi eksternal untuk label ini.
 - Gloss Indonesia lanjutan arsip (7.197 entri) adalah sidecar terpisah di luar paket inti dan arsip keputusan tetap RyP; sidecar itu tidak ikut lisensi paket ini dan tidak masuk aplikasi/Space.
 
 ---
