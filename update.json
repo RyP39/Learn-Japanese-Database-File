@@ -7,13 +7,13 @@
   "program_min": "0.12.0"
  },
  "database_paket": {
-  "versi": "3.3.26",
+  "versi": "3.4.0",
   "format": 4,
   "program_min": "0.14.31",
   "penunjuk": "database-v2.json",
   "penunjuk_url": "https://raw.githubusercontent.com/RyP39/Learn-Japanese-Database-File/main/database-v2.json",
-  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.3.26/manifest.json",
-  "catatan": "Entri database di atas legacy v1.4.1 format 3 untuk aplikasi lama; paket format 4 program >= 0.14.31, database-only update lewat penunjuk database-v2.json."
+  "manifest_url": "https://github.com/RyP39/Learn-Japanese-Database-File/releases/download/database-v3.4.0/manifest.json",
+  "catatan": "Entri database di atas legacy v1.4.1 untuk aplikasi lama; paket database program >= 0.14.31, database-only update lewat penunjuk database-v2.json."
  },
  "berkas": {
   "windows": {
